@@ -3,6 +3,12 @@
 FROM python:3.11-slim AS builder
 ARG INSTALL_ML=false
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy PIP_NO_CACHE_DIR=1
+# Optional: trust an extra CA when building behind a TLS-intercepting corporate proxy:
+#   docker build --secret id=extra_ca,src=/path/to/ca.crt -f backend/Dockerfile .
+RUN --mount=type=secret,id=extra_ca,required=false \
+    if [ -s /run/secrets/extra_ca ]; then cp /run/secrets/extra_ca /usr/local/share/ca-certificates/extra.crt \
+    && update-ca-certificates >/dev/null; fi
+ENV SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt PIP_CERT=/etc/ssl/certs/ca-certificates.crt UV_NATIVE_TLS=1
 RUN pip install --no-cache-dir uv==0.11.32
 WORKDIR /app
 COPY backend/pyproject.toml backend/uv.lock backend/.python-version ./
