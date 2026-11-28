@@ -15,6 +15,7 @@ x-backend-env: &backend-env
   PRO_DAILY_LLM_CALLS: ${PRO_DAILY_LLM_CALLS:-200}
   STORAGE_DIR: /var/lib/skillmate/uploads
   SENTRY_DSN: ${SENTRY_DSN:-}
+  SEED_ON_START: ${SEED_ON_START:-true}
 
 services:
   postgres:
@@ -46,6 +47,7 @@ services:
       context: .
       dockerfile: backend/Dockerfile
       args: { INSTALL_ML: "${INSTALL_ML:-false}" }
+      secrets: [extra_ca]
     image: skillmate-backend:local
     command: ["api"]
     environment: *backend-env
@@ -74,6 +76,7 @@ services:
     build:
       context: frontend
       args: { VITE_API_BASE_URL: /api/v1 }
+      secrets: [extra_ca]
     image: skillmate-frontend:local
     ports: ["8080:8080"]
     depends_on:
@@ -82,3 +85,8 @@ services:
 volumes:
   pgdata:
   uploads:
+
+secrets:
+  # Only needed when building behind a TLS-intercepting proxy: EXTRA_CA_FILE=/path/to/ca.crt docker compose build
+  extra_ca:
+    file: ${EXTRA_CA_FILE:-/dev/null}

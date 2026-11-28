@@ -32,8 +32,9 @@ Each entry: decision · why · how to reverse.
 9. **Rate limiting** is implemented in-house (fixed window) with Redis storage and an in-memory
    fallback, instead of adding slowapi, so limits work identically in tests and production and the
    429 uses the standard error shape.
-10. **LLM quota counts LLM-triggering requests** (resume upload, gap analysis is LLM-free but roadmap,
-    interview start/answer are counted) against `usage_events` of kind `llm_call` per UTC day.
+10. **LLM quota counts actual LLM calls** (`usage_events` of kind `llm_call` per UTC day). LLM-triggering
+    routes (resume upload, roadmap, interview start/answer) check `used + expected_calls <= limit` before
+    enqueueing and return 429 `quota_exceeded`. Gap analysis is LLM-free and not limited.
 11. **Curated resources** in `roles.json` point at official documentation and well-known free courses.
     Where no specific page is curated, the resource is a search link (`search: <query>`), never an
     invented URL.
@@ -48,3 +49,22 @@ Each entry: decision · why · how to reverse.
 17. **Gap thresholds:** the spec's "matched ≥ 0.67" is read as "≥ 2/3": coverage is compared after
     rounding to 2 decimals, so level 2 (2/3 = 0.6667) is *matched* and level 1 (0.33) is *weak*. Read
     literally, only level 3 could ever match, which defeats the purpose of a 0–3 scale.
+18. **Frontend dependency upgrades for security:** `npm audit` flagged react-router 6 (open-redirect
+    advisories fixed only in 7.18+), zod < 4.6.6 and postcss. Upgraded to react-router-dom 7.18.5, zod 4.6.7
+    (+ @hookform/resolvers 7 / react-hook-form 7.92) and postcss 8.5.33. The stack spec named the libraries,
+    not versions, so this stays within it.
+19. **CSRF defence in depth:** `/auth/refresh` and `/auth/logout` reject browser requests whose `Origin` is
+    neither the API's own origin nor in `CORS_ORIGINS`. Combined with `SameSite=Lax` and the refresh endpoint
+    only returning tokens in the body, cross-site requests cannot use the cookie.
+20. **Same-origin API in every deployment:** nginx (compose) and Vercel rewrites proxy `/api/*`, so the refresh
+    cookie is first-party. `COOKIE_SAMESITE=none` + `COOKIE_SECURE=true` is supported for split-origin setups.
+21. **Optional Postgres test run:** the default suite uses SQLite (spec). Setting `TEST_DATABASE_URL` runs the
+    same suite on Postgres + pgvector; CI does both so the pgvector `<=>` query path is tested.
+22. **Seed on start in compose** (`SEED_ON_START=true`) so the README quick start is three commands; it is off by
+    default elsewhere (production runs `python -m app.cli seed` once). Seeding is idempotent.
+23. **Docker builds accept an optional CA** via a BuildKit secret (`EXTRA_CA_FILE`), a no-op otherwise. Needed to
+    build behind TLS-intercepting proxies (including the environment this was built in).
+24. **Production storage is S3-compatible** in the Render blueprint because the API and worker run on separate
+    machines without a shared disk; the image always includes the `s3` extra (boto3).
+25. **SQL bound parameters are hidden from error messages outside development** (`hide_parameters=True`), so
+    resume content can never leak into logs through a database error.

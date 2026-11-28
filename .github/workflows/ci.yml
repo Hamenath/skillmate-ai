@@ -1,0 +1,165 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  UV_VERSION: "0.11.32"
+  PYTHON_VERSION: "3.11"
+  NODE_VERSION: "22"
+
+jobs:
+  lint:
+    name: Lint (ruff, mypy, eslint, tsc)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with: { version: "${{ env.UV_VERSION }}", enable-cache: true, cache-dependency-glob: backend/uv.lock }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}", cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - name: Backend lint
+        working-directory: backend
+        run: |
+          uv sync --frozen
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy app
+      - name: Frontend lint
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run lint
+          npm run typecheck
+
+  test-backend:
+    name: Backend tests (SQLite + Postgres/pgvector)
+    needs: lint
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: skillmate, POSTGRES_PASSWORD: skillmate, POSTGRES_DB: skillmate_test }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U skillmate" --health-interval 5s --health-timeout 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with: { version: "${{ env.UV_VERSION }}", enable-cache: true, cache-dependency-glob: backend/uv.lock }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: Tests on SQLite with coverage gate (>= 70% overall)
+        working-directory: backend
+        run: |
+          uv sync --frozen
+          uv run pytest -q --cov=app --cov-report=xml --cov-fail-under=70
+      - name: Gap engine coverage gate (>= 95%)
+        working-directory: backend
+        run: uv run pytest -q tests/unit/test_gap_engine.py --cov=app.ai.gap_engine --cov-fail-under=95
+      - name: Tests on Postgres + pgvector
+        working-directory: backend
+        env:
+          TEST_DATABASE_URL: postgresql+asyncpg://skillmate:skillmate@localhost:5432/skillmate_test
+        run: uv run pytest -q
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: backend-coverage, path: backend/coverage.xml, if-no-files-found: ignore }
+
+  test-frontend:
+    name: Frontend unit tests
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}", cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - working-directory: frontend
+        run: |
+          npm ci
+          npm test
+          npm run build
+
+  audit:
+    name: Dependency audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with: { version: "${{ env.UV_VERSION }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}" }
+      - name: pip-audit
+        working-directory: backend
+        run: |
+          uv sync --frozen
+          uv export --frozen --no-dev --no-hashes --no-emit-project --format requirements-txt | grep -v '^en-core-web-sm' > /tmp/req.txt
+          uv run pip-audit -r /tmp/req.txt --disable-pip --no-deps
+      - name: npm audit
+        working-directory: frontend
+        run: npm audit --omit=dev --audit-level=high
+
+  build-e2e:
+    name: Build images + Playwright smoke test
+    needs: [test-backend, test-frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build images
+        run: docker compose build
+      - name: Start stack
+        run: |
+          docker compose up -d
+          for i in $(seq 1 60); do curl -fs http://localhost:8080/api/v1/openapi.json >/dev/null && break; sleep 2; done
+          curl -fs http://localhost:8000/health && curl -fs http://localhost:8000/ready
+          docker compose exec -T backend python -m app.cli seed
+          docker compose exec -T backend python -m app.cli seed   # idempotency check
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}", cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - name: Playwright
+        working-directory: frontend
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npx playwright test --trace off
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs --no-color > compose.log
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: e2e-debug, path: "frontend/playwright-report\ncompose.log", if-no-files-found: ignore }
+      - run: docker compose down -v
+        if: always()
+
+  deploy:
+    name: Deploy (optional)
+    needs: [build-e2e, audit]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      RENDER_DEPLOY_HOOK_BACKEND: ${{ secrets.RENDER_DEPLOY_HOOK_BACKEND }}
+      RENDER_DEPLOY_HOOK_WORKER: ${{ secrets.RENDER_DEPLOY_HOOK_WORKER }}
+      VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+    steps:
+      - name: Trigger deploy hooks (skipped when secrets are not configured)
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK_BACKEND$VERCEL_DEPLOY_HOOK" ]; then echo "No deploy secrets configured; skipping."; exit 0; fi
+          [ -n "$RENDER_DEPLOY_HOOK_BACKEND" ] && curl -fsS -X POST "$RENDER_DEPLOY_HOOK_BACKEND" >/dev/null && echo "backend deploy triggered"
+          [ -n "$RENDER_DEPLOY_HOOK_WORKER" ] && curl -fsS -X POST "$RENDER_DEPLOY_HOOK_WORKER" >/dev/null && echo "worker deploy triggered"
+          [ -n "$VERCEL_DEPLOY_HOOK" ] && curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" >/dev/null && echo "frontend deploy triggered"
+          true

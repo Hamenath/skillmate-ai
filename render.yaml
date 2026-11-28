@@ -1,0 +1,57 @@
+# Render Blueprint: backend API, Celery worker and Redis (Key Value). Postgres lives on Neon.
+# Docs: docs/DEPLOYMENT.md. Secrets marked `sync: false` are entered in the Render dashboard.
+services:
+  - type: web
+    name: skillmate-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    dockerCommand: /app/docker/entrypoint.sh api
+    healthCheckPath: /health
+    plan: starter
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: DATABASE_URL, sync: false }          # postgresql+asyncpg://...neon.tech/db?ssl=require (direct, not pooled)
+      - { key: REDIS_URL, fromService: { type: keyvalue, name: skillmate-redis, property: connectionString } }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: CORS_ORIGINS, sync: false }          # https://your-app.vercel.app
+      - { key: COOKIE_SECURE, value: "true" }
+      - { key: BEHIND_HTTPS, value: "true" }
+      - { key: FORWARDED_ALLOW_IPS, value: "*" }    # Render's proxy sets X-Forwarded-For
+      - { key: LLM_PROVIDER, value: mock }          # gemini | openai once a key is set
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: OPENAI_API_KEY, sync: false }
+      - { key: STORAGE_BACKEND, value: s3 }         # Render disks are per-service; share files with the worker via S3/R2
+      - { key: S3_BUCKET, sync: false }
+      - { key: S3_ENDPOINT_URL, sync: false }
+      - { key: AWS_ACCESS_KEY_ID, sync: false }
+      - { key: AWS_SECRET_ACCESS_KEY, sync: false }
+      - { key: SENTRY_DSN, sync: false }
+
+  - type: worker
+    name: skillmate-worker
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    dockerCommand: /app/docker/entrypoint.sh worker
+    plan: starter
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: DATABASE_URL, sync: false }
+      - { key: REDIS_URL, fromService: { type: keyvalue, name: skillmate-redis, property: connectionString } }
+      - { key: JWT_SECRET, fromService: { type: web, name: skillmate-api, envVarKey: JWT_SECRET } }
+      - { key: LLM_PROVIDER, value: mock }
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: OPENAI_API_KEY, sync: false }
+      - { key: STORAGE_BACKEND, value: s3 }
+      - { key: S3_BUCKET, sync: false }
+      - { key: S3_ENDPOINT_URL, sync: false }
+      - { key: AWS_ACCESS_KEY_ID, sync: false }
+      - { key: AWS_SECRET_ACCESS_KEY, sync: false }
+      - { key: SENTRY_DSN, sync: false }
+
+  - type: keyvalue
+    name: skillmate-redis
+    plan: free
+    ipAllowList: []          # only reachable from Render services
+    maxmemoryPolicy: noeviction
