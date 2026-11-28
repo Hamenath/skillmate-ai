@@ -1,0 +1,26 @@
+# Hot-reload overrides: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+services:
+  backend:
+    command: ["sh", "-c", "python -m app.cli migrate && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"]
+    entrypoint: []
+    volumes:
+      - ./backend/app:/app/app
+      - ./backend/alembic:/app/alembic
+      - ./data:/app/data
+      - uploads:/var/lib/skillmate/uploads
+  worker:
+    command: ["watchfiles", "--filter", "python", "celery -A app.workers.celery_app worker --loglevel=INFO --concurrency=2", "/app/app"]
+    entrypoint: []
+    volumes:
+      - ./backend/app:/app/app
+      - ./data:/app/data
+      - uploads:/var/lib/skillmate/uploads
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    command: ["sh", "-c", "npm ci && npm run dev -- --host 0.0.0.0 --port 8080"]
+    environment:
+      VITE_PROXY_TARGET: http://backend:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules

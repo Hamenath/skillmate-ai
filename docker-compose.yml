@@ -1,0 +1,84 @@
+# Local stack: docker compose up --build   (then open http://localhost:8080, API docs at http://localhost:8000/docs)
+x-backend-env: &backend-env
+  ENVIRONMENT: ${ENVIRONMENT:-development}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-skillmate}:${POSTGRES_PASSWORD:-skillmate}@postgres:5432/${POSTGRES_DB:-skillmate}
+  REDIS_URL: redis://redis:6379/0
+  JWT_SECRET: ${JWT_SECRET:-change-me-in-production-please-32b}
+  COOKIE_SECURE: ${COOKIE_SECURE:-false}
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://localhost:5173}
+  LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+  GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+  OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+  EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-hash}
+  FREE_DAILY_LLM_CALLS: ${FREE_DAILY_LLM_CALLS:-20}
+  PRO_DAILY_LLM_CALLS: ${PRO_DAILY_LLM_CALLS:-200}
+  STORAGE_DIR: /var/lib/skillmate/uploads
+  SENTRY_DSN: ${SENTRY_DSN:-}
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-skillmate}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-skillmate}
+      POSTGRES_DB: ${POSTGRES_DB:-skillmate}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-skillmate} -d ${POSTGRES_DB:-skillmate}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports: ["6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args: { INSTALL_ML: "${INSTALL_ML:-false}" }
+    image: skillmate-backend:local
+    command: ["api"]
+    environment: *backend-env
+    volumes: [uploads:/var/lib/skillmate/uploads]
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  worker:
+    image: skillmate-backend:local
+    command: ["worker"]
+    environment: *backend-env
+    volumes: [uploads:/var/lib/skillmate/uploads]
+    stop_grace_period: 60s
+    depends_on:
+      backend: { condition: service_healthy }   # backend applies migrations first
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A app.workers.celery_app inspect ping -d celery@$$HOSTNAME --timeout 5 | grep -q pong"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  frontend:
+    build:
+      context: frontend
+      args: { VITE_API_BASE_URL: /api/v1 }
+    image: skillmate-frontend:local
+    ports: ["8080:8080"]
+    depends_on:
+      backend: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  uploads:
