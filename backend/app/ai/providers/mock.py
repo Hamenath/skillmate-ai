@@ -350,7 +350,10 @@ class MockProvider:
         skill = ctx.get("skill", "")
         topic = ctx.get("skill_name", skill) or "this topic"
         if missed:
-            q = f"Following up: how does {missed[0]} come into play with {topic}? Give a concrete example."
+            q = (
+                f"Your answer did not cover '{missed[0]}'. Can you explain what it means for {topic} "
+                "and give a concrete example from a project?"
+            )
         else:
             q = f"Good answer. What trade-offs or failure modes would you watch for when using {topic} in production?"
         return {"question": q, "skill": skill}

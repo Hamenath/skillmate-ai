@@ -19,7 +19,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { useJobStatus } from "@/lib/useJobStatus";
-import { roadmapSchema, type RoadmapValues } from "@/lib/validation";
+import { roadmapSchema, type RoadmapInput, type RoadmapValues } from "@/lib/validation";
 
 function ResourceLink({ item }: { item: RoadmapItem }) {
   if (item.resource_url)
@@ -70,7 +70,7 @@ export default function RoadmapPage() {
   const toggle = useToggleItem();
   const [jobId, setJobId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const form = useForm<RoadmapValues>({ resolver: zodResolver(roadmapSchema), defaultValues: { weeks: 8, hours_per_week: 8 } });
+  const form = useForm<RoadmapInput, unknown, RoadmapValues>({ resolver: zodResolver(roadmapSchema), defaultValues: { weeks: 8, hours_per_week: 8 } });
   const poll = useJobStatus(jobId, {
     onDone: () => {
       void qc.invalidateQueries({ queryKey: qk.roadmap });

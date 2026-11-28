@@ -13,10 +13,14 @@ from app.core.config import get_settings
 
 
 def make_engine(url: str | None = None, *, null_pool: bool = False) -> AsyncEngine:
-    url = url or get_settings().database_url
-    kwargs: dict[str, object] = {"pool_pre_ping": True}
-    if null_pool or url.startswith("sqlite"):
-        kwargs = {"poolclass": NullPool}
+    settings = get_settings()
+    url = url or settings.database_url
+    # Never echo bound parameters (which can contain resume data) into error messages/logs outside dev.
+    hide = settings.environment != "development"
+    kwargs: dict[str, object] = {"pool_pre_ping": True, "hide_parameters": hide}
+    # Tests use a fresh event loop per test, so pooled connections must not outlive a loop.
+    if null_pool or url.startswith("sqlite") or settings.environment == "test":
+        kwargs = {"poolclass": NullPool, "hide_parameters": hide}
     engine = create_async_engine(url, **kwargs)  # type: ignore[arg-type]
     if url.startswith("sqlite"):
 

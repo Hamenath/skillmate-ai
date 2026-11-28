@@ -119,3 +119,22 @@ async def test_expired_access_token(anon: httpx.AsyncClient, user: httpx.AsyncCl
     )
     r = await anon.get("/api/v1/auth/me", headers={"Authorization": f"Bearer {token}"})
     assert r.status_code == 401 and r.json()["error"]["code"] == "token_expired"
+
+
+async def test_refresh_rejects_foreign_origin(anon: httpx.AsyncClient) -> None:
+    r = await anon.post("/api/v1/auth/register", json={"name": "O", "email": _email(), "password": "Origin-pass-1"})
+    assert r.status_code == 201
+    r = await anon.post("/api/v1/auth/refresh", headers={"Origin": "https://evil.example"})
+    assert r.status_code == 403 and r.json()["error"]["code"] == "bad_origin"
+    r = await anon.post("/api/v1/auth/logout", headers={"Origin": "https://evil.example"})
+    assert r.status_code == 403
+    r = await anon.post("/api/v1/auth/refresh", headers={"Origin": "http://localhost:5173"})
+    assert r.status_code == 200
+    r = await anon.post("/api/v1/auth/refresh", headers={"Origin": "http://test"})
+    assert r.status_code == 200
+
+
+async def test_cookie_flags(anon: httpx.AsyncClient) -> None:
+    r = await anon.post("/api/v1/auth/register", json={"name": "F", "email": _email(), "password": "Cookie-flags-1"})
+    cookie = r.headers["set-cookie"].lower()
+    assert "httponly" in cookie and "samesite=lax" in cookie and "path=/api/v1/auth" in cookie

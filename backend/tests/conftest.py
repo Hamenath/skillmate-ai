@@ -13,7 +13,8 @@ _TMP = Path(tempfile.mkdtemp(prefix="skillmate-tests-"))
 os.environ.update(
     {
         "ENVIRONMENT": "test",
-        "DATABASE_URL": f"sqlite+aiosqlite:///{_TMP / 'test.db'}",
+        # SQLite by default; set TEST_DATABASE_URL to a throwaway Postgres+pgvector DB to cover pgvector paths.
+        "DATABASE_URL": os.environ.get("TEST_DATABASE_URL") or f"sqlite+aiosqlite:///{_TMP / 'test.db'}",
         "CELERY_TASK_ALWAYS_EAGER": "true",
         "STORAGE_DIR": str(_TMP / "uploads"),
         "LLM_PROVIDER": "mock",

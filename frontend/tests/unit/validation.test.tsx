@@ -64,7 +64,7 @@ describe("RegisterPage inline errors", () => {
   it("shows accessible inline messages and does not submit invalid data", async () => {
     const user = userEvent.setup();
     render(
-      <MemoryRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <MemoryRouter>
         <RegisterPage />
       </MemoryRouter>,
     );

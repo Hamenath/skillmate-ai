@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, Query, Request, Response, status
 
 from app.api.deps import DB, CurrentUser
 from app.core.config import get_settings
-from app.core.errors import Unauthorized
+from app.core.errors import AppError, Unauthorized
 from app.core.rate_limit import rate_limit
 from app.schemas.auth import LoginIn, RefreshIn, RegisterIn, TokenOut, UserOut
 from app.schemas.common import ErrorResponse
@@ -32,6 +32,17 @@ def _set_cookie(resp: Response, token: str, expires: datetime) -> None:
         max_age=s.refresh_token_days * 86400,
         expires=expires,
     )
+
+
+def check_origin(request: Request) -> None:
+    """CSRF defence in depth for cookie-authenticated endpoints: browsers always send Origin on POST."""
+    origin = request.headers.get("origin")
+    if origin is None:
+        return  # non-browser client (uses the JSON body token) or very old browser
+    same = f"{request.url.scheme}://{request.headers.get('host', '')}"
+    if origin == same or origin in get_settings().cors_origins:
+        return
+    raise AppError("Request origin is not allowed", code="bad_origin", status_code=403)
 
 
 def _token_out(user: object, access: str, refresh: str, include_refresh: bool) -> TokenOut:
@@ -75,7 +86,7 @@ async def login(body: LoginIn, db: DB, response: Response, include_refresh: bool
 @router.post(
     "/refresh",
     response_model=TokenOut,
-    dependencies=[Depends(rate_limit("auth:refresh", per_minute=20))],
+    dependencies=[Depends(check_origin), Depends(rate_limit("auth:refresh", per_minute=20))],
     responses={401: {"model": ErrorResponse}, **LIMITED},
 )
 async def refresh(
@@ -90,7 +101,7 @@ async def refresh(
     return _token_out(user, access, new_raw, include_refresh)
 
 
-@router.post("/logout", status_code=status.HTTP_204_NO_CONTENT)
+@router.post("/logout", status_code=status.HTTP_204_NO_CONTENT, dependencies=[Depends(check_origin)])
 async def logout(request: Request, response: Response, db: DB, body: RefreshIn | None = None) -> Response:
     raw = (body.refresh_token if body else None) or request.cookies.get(COOKIE)
     if raw:

@@ -35,7 +35,8 @@ export const roadmapSchema = z.object({
   weeks: z.coerce.number().int("Whole weeks only").min(1, "At least 1 week").max(24, "At most 24 weeks"),
   hours_per_week: z.coerce.number().int("Whole hours only").min(1, "At least 1 hour").max(60, "At most 60 hours"),
 });
-export type RoadmapValues = z.infer<typeof roadmapSchema>;
+export type RoadmapValues = z.output<typeof roadmapSchema>;
+export type RoadmapInput = z.input<typeof roadmapSchema>;
 
 export const answerSchema = z.object({
   answer: z.string().trim().min(1, "Write an answer before submitting").max(5000, "Keep it under 5000 characters"),
@@ -47,6 +48,6 @@ export const resumeFileSchema = z
   .refine((f) => f.size > 0, "The file is empty")
   .refine((f) => f.size <= MAX_RESUME_MB * 1024 * 1024, `The file must be ${MAX_RESUME_MB} MB or smaller`);
 
-export function firstError(result: z.SafeParseReturnType<unknown, unknown>): string | null {
-  return result.success ? null : (result.error.issues[0]?.message ?? "Invalid value");
+export function firstError(result: { success: boolean; error?: { issues: { message: string }[] } }): string | null {
+  return result.success ? null : (result.error?.issues[0]?.message ?? "Invalid value");
 }

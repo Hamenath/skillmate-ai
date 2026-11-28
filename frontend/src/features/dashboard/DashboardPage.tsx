@@ -47,8 +47,8 @@ export default function DashboardPage() {
         <Card>
           <CardHeader className="pb-2"><CardTitle className="text-base">Streak</CardTitle></CardHeader>
           <CardContent className="space-y-2">
-            <p className="flex items-center gap-2 text-4xl font-bold"><Flame className="h-8 w-8 text-warning" aria-hidden />{p.streak.current}<span className="text-base font-normal text-muted-foreground">days</span></p>
-            <p className="text-sm text-muted-foreground">Longest: {p.streak.longest} days · {p.streak.active_today ? "Active today ✓" : "Complete a topic to keep it going"}</p>
+            <p className="flex items-center gap-2 text-4xl font-bold"><Flame className="h-8 w-8 text-warning" aria-hidden />{p.streak.current}<span className="text-base font-normal text-muted-foreground">{p.streak.current === 1 ? "day" : "days"}</span></p>
+            <p className="text-sm text-muted-foreground">Longest: {p.streak.longest} {p.streak.longest === 1 ? "day" : "days"} · {p.streak.active_today ? "Active today ✓" : "Complete a topic to keep it going"}</p>
             <p className="text-sm text-muted-foreground">{Math.round(p.total_minutes / 60)} h learned in total</p>
           </CardContent>
         </Card>

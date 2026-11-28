@@ -12,10 +12,10 @@ ENV SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt PIP_CERT=/etc/ssl/certs/ca-
 RUN pip install --no-cache-dir uv==0.11.32
 WORKDIR /app
 COPY backend/pyproject.toml backend/uv.lock backend/.python-version ./
-RUN uv sync --frozen --no-dev --no-install-project --python /usr/local/bin/python3.11 \
+RUN uv sync --frozen --no-dev --no-install-project --extra s3 --python /usr/local/bin/python3.11 \
     $( [ "$INSTALL_ML" = "true" ] && echo "--extra ml" )
 COPY backend/ ./
-RUN uv sync --frozen --no-dev --python /usr/local/bin/python3.11 $( [ "$INSTALL_ML" = "true" ] && echo "--extra ml" )
+RUN uv sync --frozen --no-dev --extra s3 --python /usr/local/bin/python3.11 $( [ "$INSTALL_ML" = "true" ] && echo "--extra ml" )
 
 FROM python:3.11-slim AS runtime
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PATH="/app/.venv/bin:$PATH" \

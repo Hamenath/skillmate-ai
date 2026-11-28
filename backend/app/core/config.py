@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     access_token_minutes: int = 15
     refresh_token_days: int = 7
     cookie_secure: bool = False
+    cookie_samesite: Literal["lax", "strict", "none"] = "lax"
     cookie_domain: str | None = None
     google_client_id: str | None = None
     google_client_secret: str | None = None
@@ -100,6 +101,9 @@ class Settings(BaseSettings):
 @lru_cache
 def get_settings() -> Settings:
     s = Settings()
-    if s.environment == "production" and s.jwt_secret.startswith("change-me"):
-        raise RuntimeError("JWT_SECRET must be set in production")
+    if s.environment == "production":
+        if s.jwt_secret.startswith("change-me") or len(s.jwt_secret) < 32:
+            raise RuntimeError("JWT_SECRET must be a random value of at least 32 characters in production")
+        if s.cookie_samesite == "none" and not s.cookie_secure:
+            raise RuntimeError("COOKIE_SAMESITE=none requires COOKIE_SECURE=true")
     return s
