@@ -1,0 +1,220 @@
+{
+  "role": "python-developer",
+  "questions": [
+    {
+      "id": "python-developer-01",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "What is the difference between a list and a tuple in Python, and when would you use each?",
+      "key_points": [
+        "mutable",
+        "immutable",
+        "hashable",
+        "dictionary key",
+        "performance"
+      ]
+    },
+    {
+      "id": "python-developer-02",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain how Python generators work and why they are memory efficient.",
+      "key_points": [
+        "yield",
+        "lazy",
+        "iterator",
+        "memory",
+        "next"
+      ]
+    },
+    {
+      "id": "python-developer-03",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "python-developer-04",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "What are decorators and how would you write one that times a function?",
+      "key_points": [
+        "wrapper",
+        "functools.wraps",
+        "higher-order",
+        "time"
+      ]
+    },
+    {
+      "id": "python-developer-05",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain *args and **kwargs.",
+      "key_points": [
+        "positional",
+        "keyword",
+        "variable",
+        "unpacking"
+      ]
+    },
+    {
+      "id": "python-developer-06",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "What is the GIL and how does it affect threading vs. multiprocessing?",
+      "key_points": [
+        "global interpreter lock",
+        "cpu-bound",
+        "i/o-bound",
+        "processes"
+      ]
+    },
+    {
+      "id": "python-developer-07",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain context managers and the with statement.",
+      "key_points": [
+        "__enter__",
+        "__exit__",
+        "cleanup",
+        "contextlib",
+        "resources"
+      ]
+    },
+    {
+      "id": "python-developer-08",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "Shallow copy vs. deep copy?",
+      "key_points": [
+        "references",
+        "nested",
+        "copy",
+        "deepcopy"
+      ]
+    },
+    {
+      "id": "python-developer-09",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "What are mutable default arguments and why are they dangerous?",
+      "key_points": [
+        "shared",
+        "default",
+        "none",
+        "evaluated once"
+      ]
+    },
+    {
+      "id": "python-developer-10",
+      "skill": "object-oriented-programming",
+      "difficulty": "medium",
+      "question": "Explain dunder methods and give examples.",
+      "key_points": [
+        "__init__",
+        "__repr__",
+        "__eq__",
+        "operator overloading"
+      ]
+    },
+    {
+      "id": "python-developer-11",
+      "skill": "concurrency",
+      "difficulty": "medium",
+      "question": "When would you use asyncio?",
+      "key_points": [
+        "i/o-bound",
+        "event loop",
+        "await",
+        "coroutines",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "python-developer-12",
+      "skill": "fastapi",
+      "difficulty": "medium",
+      "question": "How does dependency injection work in FastAPI?",
+      "key_points": [
+        "depends",
+        "reuse",
+        "testing",
+        "override",
+        "session"
+      ]
+    },
+    {
+      "id": "python-developer-13",
+      "skill": "django",
+      "difficulty": "medium",
+      "question": "Explain Django's ORM querysets and lazy evaluation.",
+      "key_points": [
+        "lazy",
+        "select_related",
+        "prefetch_related",
+        "filter"
+      ]
+    },
+    {
+      "id": "python-developer-14",
+      "skill": "pytest",
+      "difficulty": "easy",
+      "question": "What are pytest fixtures and how do scopes work?",
+      "key_points": [
+        "setup",
+        "teardown",
+        "function",
+        "module",
+        "session",
+        "yield"
+      ]
+    },
+    {
+      "id": "python-developer-15",
+      "skill": "data-structures",
+      "difficulty": "easy",
+      "question": "When would you use a set vs. a list vs. a dict?",
+      "key_points": [
+        "membership",
+        "order",
+        "duplicates",
+        "lookup",
+        "o(1)"
+      ]
+    },
+    {
+      "id": "python-developer-16",
+      "skill": "clean-code",
+      "difficulty": "easy",
+      "question": "What makes Python code Pythonic?",
+      "key_points": [
+        "pep 8",
+        "readable",
+        "comprehensions",
+        "idioms",
+        "explicit"
+      ]
+    },
+    {
+      "id": "python-developer-17",
+      "skill": "rest-apis",
+      "difficulty": "medium",
+      "question": "How do you validate request payloads in a Python API?",
+      "key_points": [
+        "pydantic",
+        "schema",
+        "422",
+        "types",
+        "errors"
+      ]
+    }
+  ]
+}

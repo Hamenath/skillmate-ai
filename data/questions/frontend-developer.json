@@ -1,0 +1,222 @@
+{
+  "role": "frontend-developer",
+  "questions": [
+    {
+      "id": "frontend-developer-01",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "frontend-developer-02",
+      "skill": "javascript",
+      "difficulty": "easy",
+      "question": "Explain the difference between let, const and var.",
+      "key_points": [
+        "scope",
+        "block",
+        "hoisting",
+        "reassign",
+        "function"
+      ]
+    },
+    {
+      "id": "frontend-developer-03",
+      "skill": "javascript",
+      "difficulty": "medium",
+      "question": "What is a closure? Give a practical example.",
+      "key_points": [
+        "function",
+        "scope",
+        "outer",
+        "variables",
+        "private"
+      ]
+    },
+    {
+      "id": "frontend-developer-04",
+      "skill": "javascript",
+      "difficulty": "medium",
+      "question": "Explain the event loop, microtasks and macrotasks.",
+      "key_points": [
+        "call stack",
+        "queue",
+        "promise",
+        "settimeout",
+        "async"
+      ]
+    },
+    {
+      "id": "frontend-developer-05",
+      "skill": "javascript",
+      "difficulty": "easy",
+      "question": "What is the difference between == and ===?",
+      "key_points": [
+        "type coercion",
+        "strict",
+        "equality"
+      ]
+    },
+    {
+      "id": "frontend-developer-06",
+      "skill": "typescript",
+      "difficulty": "medium",
+      "question": "What are generics in TypeScript and why are they useful?",
+      "key_points": [
+        "type parameter",
+        "reuse",
+        "type safety",
+        "constraints"
+      ]
+    },
+    {
+      "id": "frontend-developer-07",
+      "skill": "react",
+      "difficulty": "easy",
+      "question": "What is the virtual DOM and how does reconciliation work?",
+      "key_points": [
+        "diff",
+        "render",
+        "keys",
+        "update",
+        "dom"
+      ]
+    },
+    {
+      "id": "frontend-developer-08",
+      "skill": "react",
+      "difficulty": "medium",
+      "question": "Explain useEffect and its dependency array, including cleanup.",
+      "key_points": [
+        "side effects",
+        "dependencies",
+        "cleanup",
+        "re-render",
+        "stale"
+      ]
+    },
+    {
+      "id": "frontend-developer-09",
+      "skill": "react",
+      "difficulty": "medium",
+      "question": "When would you use useMemo or useCallback?",
+      "key_points": [
+        "memoization",
+        "expensive",
+        "referential equality",
+        "re-render"
+      ]
+    },
+    {
+      "id": "frontend-developer-10",
+      "skill": "redux",
+      "difficulty": "medium",
+      "question": "When do you need global state management, and what would you use?",
+      "key_points": [
+        "prop drilling",
+        "context",
+        "redux",
+        "server state",
+        "react query"
+      ]
+    },
+    {
+      "id": "frontend-developer-11",
+      "skill": "css",
+      "difficulty": "easy",
+      "question": "Explain the CSS box model.",
+      "key_points": [
+        "content",
+        "padding",
+        "border",
+        "margin",
+        "box-sizing"
+      ]
+    },
+    {
+      "id": "frontend-developer-12",
+      "skill": "css",
+      "difficulty": "medium",
+      "question": "Flexbox vs. CSS Grid: when do you use each?",
+      "key_points": [
+        "one-dimensional",
+        "two-dimensional",
+        "layout",
+        "alignment"
+      ]
+    },
+    {
+      "id": "frontend-developer-13",
+      "skill": "responsive-design",
+      "difficulty": "easy",
+      "question": "How do you make a page responsive down to 360px?",
+      "key_points": [
+        "media queries",
+        "mobile-first",
+        "viewport",
+        "relative units",
+        "flex"
+      ]
+    },
+    {
+      "id": "frontend-developer-14",
+      "skill": "web-accessibility",
+      "difficulty": "medium",
+      "question": "How do you make a custom dropdown accessible?",
+      "key_points": [
+        "keyboard",
+        "aria",
+        "focus",
+        "screen reader",
+        "role"
+      ]
+    },
+    {
+      "id": "frontend-developer-15",
+      "skill": "web-performance",
+      "difficulty": "medium",
+      "question": "How would you improve a slow page load?",
+      "key_points": [
+        "lazy loading",
+        "code splitting",
+        "images",
+        "cache",
+        "bundle size",
+        "lcp"
+      ]
+    },
+    {
+      "id": "frontend-developer-16",
+      "skill": "rest-apis",
+      "difficulty": "medium",
+      "question": "How do you handle loading, error and empty states when fetching data?",
+      "key_points": [
+        "loading",
+        "error",
+        "empty",
+        "retry",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "frontend-developer-17",
+      "skill": "unit-testing",
+      "difficulty": "medium",
+      "question": "How would you test a React component that fetches data?",
+      "key_points": [
+        "mock",
+        "testing library",
+        "user events",
+        "msw",
+        "assertions"
+      ]
+    }
+  ]
+}

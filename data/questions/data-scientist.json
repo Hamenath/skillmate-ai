@@ -1,0 +1,211 @@
+{
+  "role": "data-scientist",
+  "questions": [
+    {
+      "id": "data-scientist-01",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain how Python generators work and why they are memory efficient.",
+      "key_points": [
+        "yield",
+        "lazy",
+        "iterator",
+        "memory",
+        "next"
+      ]
+    },
+    {
+      "id": "data-scientist-02",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "data-scientist-03",
+      "skill": "statistics",
+      "difficulty": "medium",
+      "question": "Explain the central limit theorem and why it matters.",
+      "key_points": [
+        "sample mean",
+        "normal",
+        "sample size",
+        "distribution",
+        "inference"
+      ]
+    },
+    {
+      "id": "data-scientist-04",
+      "skill": "probability",
+      "difficulty": "medium",
+      "question": "Explain Bayes' theorem with an example such as a medical test.",
+      "key_points": [
+        "prior",
+        "likelihood",
+        "posterior",
+        "false positive",
+        "base rate"
+      ]
+    },
+    {
+      "id": "data-scientist-05",
+      "skill": "machine-learning",
+      "difficulty": "easy",
+      "question": "Explain the bias-variance trade-off.",
+      "key_points": [
+        "underfitting",
+        "overfitting",
+        "complexity",
+        "generalization"
+      ]
+    },
+    {
+      "id": "data-scientist-06",
+      "skill": "machine-learning",
+      "difficulty": "medium",
+      "question": "How does logistic regression work and how do you interpret coefficients?",
+      "key_points": [
+        "sigmoid",
+        "probability",
+        "log odds",
+        "coefficients",
+        "threshold"
+      ]
+    },
+    {
+      "id": "data-scientist-07",
+      "skill": "model-evaluation",
+      "difficulty": "medium",
+      "question": "How do you choose an evaluation metric for a business problem?",
+      "key_points": [
+        "cost",
+        "precision",
+        "recall",
+        "business",
+        "baseline"
+      ]
+    },
+    {
+      "id": "data-scientist-08",
+      "skill": "feature-engineering",
+      "difficulty": "medium",
+      "question": "Give examples of feature engineering that improved a model.",
+      "key_points": [
+        "domain",
+        "interaction",
+        "aggregation",
+        "encoding",
+        "scaling"
+      ]
+    },
+    {
+      "id": "data-scientist-09",
+      "skill": "hypothesis-testing",
+      "difficulty": "medium",
+      "question": "What are Type I and Type II errors?",
+      "key_points": [
+        "false positive",
+        "false negative",
+        "alpha",
+        "power",
+        "beta"
+      ]
+    },
+    {
+      "id": "data-scientist-10",
+      "skill": "machine-learning",
+      "difficulty": "hard",
+      "question": "How would you detect data leakage in a model?",
+      "key_points": [
+        "future information",
+        "target",
+        "validation",
+        "too good",
+        "time split"
+      ]
+    },
+    {
+      "id": "data-scientist-11",
+      "skill": "unsupervised-learning",
+      "difficulty": "medium",
+      "question": "How do you choose k in k-means clustering?",
+      "key_points": [
+        "elbow",
+        "silhouette",
+        "domain",
+        "inertia"
+      ]
+    },
+    {
+      "id": "data-scientist-12",
+      "skill": "exploratory-data-analysis",
+      "difficulty": "easy",
+      "question": "How do you detect and treat outliers?",
+      "key_points": [
+        "iqr",
+        "z-score",
+        "visualize",
+        "domain",
+        "cap",
+        "remove"
+      ]
+    },
+    {
+      "id": "data-scientist-13",
+      "skill": "scikit-learn",
+      "difficulty": "medium",
+      "question": "Explain cross-validation and when k-fold is inappropriate.",
+      "key_points": [
+        "folds",
+        "time series",
+        "grouped",
+        "leakage",
+        "variance"
+      ]
+    },
+    {
+      "id": "data-scientist-14",
+      "skill": "deep-learning",
+      "difficulty": "medium",
+      "question": "When would you choose a neural network over gradient boosting for tabular data?",
+      "key_points": [
+        "data size",
+        "unstructured",
+        "interpretability",
+        "features",
+        "compute"
+      ]
+    },
+    {
+      "id": "data-scientist-15",
+      "skill": "communication",
+      "difficulty": "easy",
+      "question": "How do you explain a model's predictions to a non-technical stakeholder?",
+      "key_points": [
+        "simple",
+        "feature importance",
+        "shap",
+        "example",
+        "business impact"
+      ]
+    },
+    {
+      "id": "data-scientist-16",
+      "skill": "sql",
+      "difficulty": "medium",
+      "question": "Write a query to compute 7-day rolling average of daily sales.",
+      "key_points": [
+        "window",
+        "avg",
+        "rows between",
+        "order by",
+        "date"
+      ]
+    }
+  ]
+}

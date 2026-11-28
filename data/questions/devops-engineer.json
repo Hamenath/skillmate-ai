@@ -1,0 +1,213 @@
+{
+  "role": "devops-engineer",
+  "questions": [
+    {
+      "id": "devops-engineer-01",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "devops-engineer-02",
+      "skill": "linux",
+      "difficulty": "easy",
+      "question": "How do Linux file permissions work? Explain chmod 755.",
+      "key_points": [
+        "read",
+        "write",
+        "execute",
+        "owner",
+        "group",
+        "others"
+      ]
+    },
+    {
+      "id": "devops-engineer-03",
+      "skill": "linux",
+      "difficulty": "medium",
+      "question": "A server is slow. How do you investigate?",
+      "key_points": [
+        "top",
+        "cpu",
+        "memory",
+        "disk",
+        "logs",
+        "iostat"
+      ]
+    },
+    {
+      "id": "devops-engineer-04",
+      "skill": "bash",
+      "difficulty": "easy",
+      "question": "Write a bash one-liner to find the 5 largest files in a directory tree.",
+      "key_points": [
+        "find",
+        "du",
+        "sort",
+        "head"
+      ]
+    },
+    {
+      "id": "devops-engineer-05",
+      "skill": "docker",
+      "difficulty": "medium",
+      "question": "How do you keep Docker images small and secure?",
+      "key_points": [
+        "multi-stage",
+        "slim",
+        "non-root",
+        "layers",
+        "scan"
+      ]
+    },
+    {
+      "id": "devops-engineer-06",
+      "skill": "kubernetes",
+      "difficulty": "medium",
+      "question": "Explain pods, deployments and services in Kubernetes.",
+      "key_points": [
+        "pod",
+        "replicas",
+        "deployment",
+        "service",
+        "selector"
+      ]
+    },
+    {
+      "id": "devops-engineer-07",
+      "skill": "kubernetes",
+      "difficulty": "medium",
+      "question": "What are liveness and readiness probes?",
+      "key_points": [
+        "restart",
+        "traffic",
+        "health",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "devops-engineer-08",
+      "skill": "kubernetes",
+      "difficulty": "hard",
+      "question": "How would you do a zero-downtime deployment?",
+      "key_points": [
+        "rolling update",
+        "readiness",
+        "blue-green",
+        "canary",
+        "rollback"
+      ]
+    },
+    {
+      "id": "devops-engineer-09",
+      "skill": "ci-cd",
+      "difficulty": "medium",
+      "question": "Design a CI/CD pipeline for a microservice.",
+      "key_points": [
+        "build",
+        "test",
+        "scan",
+        "artifact",
+        "deploy",
+        "approval"
+      ]
+    },
+    {
+      "id": "devops-engineer-10",
+      "skill": "terraform",
+      "difficulty": "medium",
+      "question": "What is Terraform state and how should it be stored in a team?",
+      "key_points": [
+        "state",
+        "remote backend",
+        "locking",
+        "s3",
+        "drift"
+      ]
+    },
+    {
+      "id": "devops-engineer-11",
+      "skill": "aws",
+      "difficulty": "medium",
+      "question": "Explain a VPC with public and private subnets.",
+      "key_points": [
+        "subnet",
+        "internet gateway",
+        "nat",
+        "route table",
+        "security group"
+      ]
+    },
+    {
+      "id": "devops-engineer-12",
+      "skill": "networking",
+      "difficulty": "easy",
+      "question": "What happens when you type a URL into a browser?",
+      "key_points": [
+        "dns",
+        "tcp",
+        "tls",
+        "http",
+        "response"
+      ]
+    },
+    {
+      "id": "devops-engineer-13",
+      "skill": "monitoring-logging",
+      "difficulty": "medium",
+      "question": "What would you monitor for a web service? Explain the golden signals.",
+      "key_points": [
+        "latency",
+        "traffic",
+        "errors",
+        "saturation",
+        "alerts"
+      ]
+    },
+    {
+      "id": "devops-engineer-14",
+      "skill": "ansible",
+      "difficulty": "easy",
+      "question": "What is idempotency in configuration management?",
+      "key_points": [
+        "same result",
+        "repeat",
+        "state",
+        "desired"
+      ]
+    },
+    {
+      "id": "devops-engineer-15",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "Which tasks would you automate with Python as a DevOps engineer?",
+      "key_points": [
+        "scripts",
+        "api",
+        "boto3",
+        "automation",
+        "reports"
+      ]
+    },
+    {
+      "id": "devops-engineer-16",
+      "skill": "site-reliability-engineering",
+      "difficulty": "medium",
+      "question": "What are SLIs, SLOs and error budgets?",
+      "key_points": [
+        "indicator",
+        "objective",
+        "budget",
+        "reliability",
+        "release"
+      ]
+    }
+  ]
+}

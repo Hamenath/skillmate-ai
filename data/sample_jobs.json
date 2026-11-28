@@ -1,0 +1,1088 @@
+{
+ "_meta": {
+  "notice": "SAMPLE DATA: all companies and listings are fictional and generated for demo/testing.",
+  "count": 56
+ },
+ "jobs": [
+  {
+   "external_id": "sample-001",
+   "title": "Graduate ML Engineer",
+   "company": "Vyom Technologies (Sample)",
+   "location": "Bangalore",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Vyom Technologies is hiring a Graduate ML Engineer (0-1 years) in Bangalore. Builds, trains, deploys and monitors machine-learning models in production. You will work with Python, Machine Learning, Deep Learning, scikit-learn and MLOps. Must-have: Python, Machine Learning, Deep Learning. Nice to have: scikit-learn, MLOps. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "machine-learning",
+    "deep-learning",
+    "scikit-learn",
+    "mlops"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ml-engineer"
+  },
+  {
+   "external_id": "sample-002",
+   "title": "Junior ML Engineer",
+   "company": "Nimbus Analytics (Sample)",
+   "location": "Pune",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Nimbus Analytics is hiring a Junior ML Engineer (1-3 years) in Pune. Builds, trains, deploys and monitors machine-learning models in production. You will work with Python, Machine Learning, Deep Learning, Statistics, Pandas and PyTorch. Must-have: Python, Machine Learning, Deep Learning. Nice to have: Statistics, Pandas, PyTorch. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "machine-learning",
+    "deep-learning",
+    "statistics",
+    "pandas",
+    "pytorch"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ml-engineer"
+  },
+  {
+   "external_id": "sample-003",
+   "title": "ML Engineer",
+   "company": "Lotus Fintech (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Lotus Fintech is hiring a ML Engineer (3-5 years) in Chennai. Builds, trains, deploys and monitors machine-learning models in production. You will work with Python, Machine Learning, Deep Learning, Docker and SQL. Must-have: Python, Machine Learning, Deep Learning. Nice to have: Docker, SQL. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "machine-learning",
+    "deep-learning",
+    "docker",
+    "sql"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ml-engineer"
+  },
+  {
+   "external_id": "sample-004",
+   "title": "Graduate ML Engineer",
+   "company": "Kaveri Labs (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Kaveri Labs is hiring a Graduate ML Engineer (0-1 years) in Hyderabad. Builds, trains, deploys and monitors machine-learning models in production. You will work with Python, Machine Learning, Deep Learning, PyTorch and Statistics. Must-have: Python, Machine Learning, Deep Learning. Nice to have: PyTorch, Statistics. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "machine-learning",
+    "deep-learning",
+    "pytorch",
+    "statistics"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ml-engineer"
+  },
+  {
+   "external_id": "sample-005",
+   "title": "Graduate Data Analyst",
+   "company": "Saffron Cloud (Sample)",
+   "location": "Chennai",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Saffron Cloud is hiring a Graduate Data Analyst (0-1 years) in Chennai. Turns raw business data into dashboards, reports and decisions. You will work with SQL, Microsoft Excel, Python, Communication, Statistics and Power BI. Must-have: SQL, Microsoft Excel, Python. Nice to have: Communication, Statistics, Power BI. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "microsoft-excel",
+    "python",
+    "communication",
+    "statistics",
+    "power-bi"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-analyst"
+  },
+  {
+   "external_id": "sample-006",
+   "title": "Junior Data Analyst",
+   "company": "Deccan Devworks (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Deccan Devworks is hiring a Junior Data Analyst (1-3 years) in Hyderabad. Turns raw business data into dashboards, reports and decisions. You will work with SQL, Microsoft Excel, Python, Power BI, Hypothesis Testing, Data Cleaning, Exploratory Data Analysis and Statistics. Must-have: SQL, Microsoft Excel, Python. Nice to have: Power BI, Hypothesis Testing, Data Cleaning, Exploratory Data Analysis, Statistics. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "microsoft-excel",
+    "python",
+    "power-bi",
+    "hypothesis-testing",
+    "data-cleaning",
+    "exploratory-data-analysis",
+    "statistics"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-analyst"
+  },
+  {
+   "external_id": "sample-007",
+   "title": "Data Analyst",
+   "company": "Monsoon Data Co (Sample)",
+   "location": "Remote",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Monsoon Data Co is hiring a Data Analyst (3-5 years) in Remote. Turns raw business data into dashboards, reports and decisions. You will work with SQL, Microsoft Excel, Python, Exploratory Data Analysis, Tableau and Data Cleaning. Must-have: SQL, Microsoft Excel, Python. Nice to have: Exploratory Data Analysis, Tableau, Data Cleaning. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "microsoft-excel",
+    "python",
+    "exploratory-data-analysis",
+    "tableau",
+    "data-cleaning"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-analyst"
+  },
+  {
+   "external_id": "sample-008",
+   "title": "Graduate Data Analyst",
+   "company": "Orbit EdTech (Sample)",
+   "location": "Bangalore",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Orbit EdTech is hiring a Graduate Data Analyst (0-1 years) in Bangalore. Turns raw business data into dashboards, reports and decisions. You will work with SQL, Microsoft Excel, Python, Tableau, Data Visualization and Communication. Must-have: SQL, Microsoft Excel, Python. Nice to have: Tableau, Data Visualization, Communication. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "microsoft-excel",
+    "python",
+    "tableau",
+    "data-visualization",
+    "communication"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-analyst"
+  },
+  {
+   "external_id": "sample-009",
+   "title": "Graduate Data Scientist",
+   "company": "BrightPeak Software (Sample)",
+   "location": "Remote",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] BrightPeak Software is hiring a Graduate Data Scientist (0-1 years) in Remote. Uses statistics and machine learning to answer business questions and build predictive models. You will work with Python, Statistics, Machine Learning, Pandas, Data Visualization, Deep Learning, Feature Engineering and Hypothesis Testing. Must-have: Python, Statistics, Machine Learning. Nice to have: Pandas, Data Visualization, Deep Learning, Feature Engineering, Hypothesis Testing. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "statistics",
+    "machine-learning",
+    "pandas",
+    "data-visualization",
+    "deep-learning",
+    "feature-engineering",
+    "hypothesis-testing"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-scientist"
+  },
+  {
+   "external_id": "sample-010",
+   "title": "Junior Data Scientist",
+   "company": "Peacock Mobility (Sample)",
+   "location": "Bangalore",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Peacock Mobility is hiring a Junior Data Scientist (1-3 years) in Bangalore. Uses statistics and machine learning to answer business questions and build predictive models. You will work with Python, Statistics, Machine Learning, NumPy and Probability. Must-have: Python, Statistics, Machine Learning. Nice to have: NumPy, Probability. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "statistics",
+    "machine-learning",
+    "numpy",
+    "probability"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-scientist"
+  },
+  {
+   "external_id": "sample-011",
+   "title": "Data Scientist",
+   "company": "Indigo Byte (Sample)",
+   "location": "Pune",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Indigo Byte is hiring a Data Scientist (3-5 years) in Pune. Uses statistics and machine learning to answer business questions and build predictive models. You will work with Python, Statistics, Machine Learning, Hypothesis Testing and Pandas. Must-have: Python, Statistics, Machine Learning. Nice to have: Hypothesis Testing, Pandas. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "statistics",
+    "machine-learning",
+    "hypothesis-testing",
+    "pandas"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-scientist"
+  },
+  {
+   "external_id": "sample-012",
+   "title": "Data Scientist",
+   "company": "Ganga AI (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Ganga AI is hiring a Data Scientist (3-5 years) in Chennai. Uses statistics and machine learning to answer business questions and build predictive models. You will work with Python, Statistics, Machine Learning, Communication, Deep Learning, Data Visualization and Exploratory Data Analysis. Must-have: Python, Statistics, Machine Learning. Nice to have: Communication, Deep Learning, Data Visualization, Exploratory Data Analysis. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "statistics",
+    "machine-learning",
+    "communication",
+    "deep-learning",
+    "data-visualization",
+    "exploratory-data-analysis"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-scientist"
+  },
+  {
+   "external_id": "sample-013",
+   "title": "Graduate Backend Developer",
+   "company": "Kaveri Labs (Sample)",
+   "location": "Pune",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Kaveri Labs is hiring a Graduate Backend Developer (0-1 years) in Pune. Designs and builds APIs, services and data stores that power applications. You will work with REST APIs, Python, SQL, PostgreSQL and Linux. Must-have: REST APIs, Python, SQL. Nice to have: PostgreSQL, Linux. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "rest-apis",
+    "python",
+    "sql",
+    "postgresql",
+    "linux"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "backend-developer"
+  },
+  {
+   "external_id": "sample-014",
+   "title": "Junior Backend Developer",
+   "company": "Banyan Health Tech (Sample)",
+   "location": "Chennai",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Banyan Health Tech is hiring a Junior Backend Developer (1-3 years) in Chennai. Designs and builds APIs, services and data stores that power applications. You will work with REST APIs, Python, SQL, Object-Oriented Programming, Data Structures and Git. Must-have: REST APIs, Python, SQL. Nice to have: Object-Oriented Programming, Data Structures, Git. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "rest-apis",
+    "python",
+    "sql",
+    "object-oriented-programming",
+    "data-structures",
+    "git"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "backend-developer"
+  },
+  {
+   "external_id": "sample-015",
+   "title": "Backend Developer",
+   "company": "Tarang Systems (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Tarang Systems is hiring a Backend Developer (3-5 years) in Hyderabad. Designs and builds APIs, services and data stores that power applications. You will work with REST APIs, Python, SQL, Unit Testing and Object-Oriented Programming. Must-have: REST APIs, Python, SQL. Nice to have: Unit Testing, Object-Oriented Programming. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "rest-apis",
+    "python",
+    "sql",
+    "unit-testing",
+    "object-oriented-programming"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "backend-developer"
+  },
+  {
+   "external_id": "sample-016",
+   "title": "Junior Backend Developer",
+   "company": "Coral Retail Tech (Sample)",
+   "location": "Remote",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Coral Retail Tech is hiring a Junior Backend Developer (1-3 years) in Remote. Designs and builds APIs, services and data stores that power applications. You will work with REST APIs, Python, SQL, Java, Docker, Linux and Git. Must-have: REST APIs, Python, SQL. Nice to have: Java, Docker, Linux, Git. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "rest-apis",
+    "python",
+    "sql",
+    "java",
+    "docker",
+    "linux",
+    "git"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "backend-developer"
+  },
+  {
+   "external_id": "sample-017",
+   "title": "Graduate Frontend Developer",
+   "company": "Orbit EdTech (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Orbit EdTech is hiring a Graduate Frontend Developer (0-1 years) in Hyderabad. Builds fast, accessible and responsive user interfaces for the web. You will work with JavaScript, React, TypeScript, HTML, Responsive Design, REST APIs and Tailwind CSS. Must-have: JavaScript, React, TypeScript. Nice to have: HTML, Responsive Design, REST APIs, Tailwind CSS. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "typescript",
+    "html",
+    "responsive-design",
+    "rest-apis",
+    "tailwind-css"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "frontend-developer"
+  },
+  {
+   "external_id": "sample-018",
+   "title": "Junior Frontend Developer",
+   "company": "Vyom Technologies (Sample)",
+   "location": "Remote",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Vyom Technologies is hiring a Junior Frontend Developer (1-3 years) in Remote. Builds fast, accessible and responsive user interfaces for the web. You will work with JavaScript, React, TypeScript, Unit Testing, Web Accessibility, REST APIs, Git and Responsive Design. Must-have: JavaScript, React, TypeScript. Nice to have: Unit Testing, Web Accessibility, REST APIs, Git, Responsive Design. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "typescript",
+    "unit-testing",
+    "web-accessibility",
+    "rest-apis",
+    "git",
+    "responsive-design"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "frontend-developer"
+  },
+  {
+   "external_id": "sample-019",
+   "title": "Frontend Developer",
+   "company": "Nimbus Analytics (Sample)",
+   "location": "Bangalore",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Nimbus Analytics is hiring a Frontend Developer (3-5 years) in Bangalore. Builds fast, accessible and responsive user interfaces for the web. You will work with JavaScript, React, TypeScript, REST APIs and CSS. Must-have: JavaScript, React, TypeScript. Nice to have: REST APIs, CSS. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "typescript",
+    "rest-apis",
+    "css"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "frontend-developer"
+  },
+  {
+   "external_id": "sample-020",
+   "title": "Junior Frontend Developer",
+   "company": "Lotus Fintech (Sample)",
+   "location": "Pune",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Lotus Fintech is hiring a Junior Frontend Developer (1-3 years) in Pune. Builds fast, accessible and responsive user interfaces for the web. You will work with JavaScript, React, TypeScript, Web Accessibility, HTML, REST APIs, Tailwind CSS and Git. Must-have: JavaScript, React, TypeScript. Nice to have: Web Accessibility, HTML, REST APIs, Tailwind CSS, Git. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "typescript",
+    "web-accessibility",
+    "html",
+    "rest-apis",
+    "tailwind-css",
+    "git"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "frontend-developer"
+  },
+  {
+   "external_id": "sample-021",
+   "title": "Graduate Full-Stack Developer",
+   "company": "Ganga AI (Sample)",
+   "location": "Bangalore",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Ganga AI is hiring a Graduate Full-Stack Developer (0-1 years) in Bangalore. Delivers features end-to-end, from database and API to the browser. You will work with JavaScript, React, Node.js, PostgreSQL, MongoDB, Authentication and Docker. Must-have: JavaScript, React, Node.js. Nice to have: PostgreSQL, MongoDB, Authentication, Docker. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "node-js",
+    "postgresql",
+    "mongodb",
+    "authentication",
+    "docker"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "full-stack-developer"
+  },
+  {
+   "external_id": "sample-022",
+   "title": "Junior Full-Stack Developer",
+   "company": "Saffron Cloud (Sample)",
+   "location": "Pune",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Saffron Cloud is hiring a Junior Full-Stack Developer (1-3 years) in Pune. Delivers features end-to-end, from database and API to the browser. You will work with JavaScript, React, Node.js, SQL, Git, CI/CD, PostgreSQL and Unit Testing. Must-have: JavaScript, React, Node.js. Nice to have: SQL, Git, CI/CD, PostgreSQL, Unit Testing. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "node-js",
+    "sql",
+    "git",
+    "ci-cd",
+    "postgresql",
+    "unit-testing"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "full-stack-developer"
+  },
+  {
+   "external_id": "sample-023",
+   "title": "Full-Stack Developer",
+   "company": "Deccan Devworks (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Deccan Devworks is hiring a Full-Stack Developer (3-5 years) in Chennai. Delivers features end-to-end, from database and API to the browser. You will work with JavaScript, React, Node.js, System Design, HTML, Docker and CI/CD. Must-have: JavaScript, React, Node.js. Nice to have: System Design, HTML, Docker, CI/CD. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "node-js",
+    "system-design",
+    "html",
+    "docker",
+    "ci-cd"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "full-stack-developer"
+  },
+  {
+   "external_id": "sample-024",
+   "title": "Junior Full-Stack Developer",
+   "company": "Monsoon Data Co (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Monsoon Data Co is hiring a Junior Full-Stack Developer (1-3 years) in Hyderabad. Delivers features end-to-end, from database and API to the browser. You will work with JavaScript, React, Node.js, PostgreSQL, SQL, Unit Testing and Authentication. Must-have: JavaScript, React, Node.js. Nice to have: PostgreSQL, SQL, Unit Testing, Authentication. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "javascript",
+    "react",
+    "node-js",
+    "postgresql",
+    "sql",
+    "unit-testing",
+    "authentication"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "full-stack-developer"
+  },
+  {
+   "external_id": "sample-025",
+   "title": "Graduate DevOps Engineer",
+   "company": "Coral Retail Tech (Sample)",
+   "location": "Chennai",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Coral Retail Tech is hiring a Graduate DevOps Engineer (0-1 years) in Chennai. Automates build, deploy and operations; keeps systems reliable and observable. You will work with Linux, Docker, Kubernetes, CI/CD and AWS. Must-have: Linux, Docker, Kubernetes. Nice to have: CI/CD, AWS. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "linux",
+    "docker",
+    "kubernetes",
+    "ci-cd",
+    "aws"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "devops-engineer"
+  },
+  {
+   "external_id": "sample-026",
+   "title": "Junior DevOps Engineer",
+   "company": "BrightPeak Software (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] BrightPeak Software is hiring a Junior DevOps Engineer (1-3 years) in Hyderabad. Automates build, deploy and operations; keeps systems reliable and observable. You will work with Linux, Docker, Kubernetes, Terraform, Git and Networking. Must-have: Linux, Docker, Kubernetes. Nice to have: Terraform, Git, Networking. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "linux",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "git",
+    "networking"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "devops-engineer"
+  },
+  {
+   "external_id": "sample-027",
+   "title": "DevOps Engineer",
+   "company": "Peacock Mobility (Sample)",
+   "location": "Remote",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Peacock Mobility is hiring a DevOps Engineer (3-5 years) in Remote. Automates build, deploy and operations; keeps systems reliable and observable. You will work with Linux, Docker, Kubernetes, Git and Ansible. Must-have: Linux, Docker, Kubernetes. Nice to have: Git, Ansible. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "linux",
+    "docker",
+    "kubernetes",
+    "git",
+    "ansible"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "devops-engineer"
+  },
+  {
+   "external_id": "sample-028",
+   "title": "DevOps Engineer",
+   "company": "Indigo Byte (Sample)",
+   "location": "Bangalore",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Indigo Byte is hiring a DevOps Engineer (3-5 years) in Bangalore. Automates build, deploy and operations; keeps systems reliable and observable. You will work with Linux, Docker, Kubernetes, Ansible, Networking, Python, CI/CD and Monitoring & Logging. Must-have: Linux, Docker, Kubernetes. Nice to have: Ansible, Networking, Python, CI/CD, Monitoring & Logging. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "linux",
+    "docker",
+    "kubernetes",
+    "ansible",
+    "networking",
+    "python",
+    "ci-cd",
+    "monitoring-logging"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "devops-engineer"
+  },
+  {
+   "external_id": "sample-029",
+   "title": "Graduate QA Engineer",
+   "company": "Lotus Fintech (Sample)",
+   "location": "Remote",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Lotus Fintech is hiring a Graduate QA Engineer (0-1 years) in Remote. Plans and automates testing so software ships with confidence. You will work with Test Automation, Manual Testing, Test Case Design, CI/CD, Python, API Testing and Java. Must-have: Test Automation, Manual Testing, Test Case Design. Nice to have: CI/CD, Python, API Testing, Java. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "test-automation",
+    "manual-testing",
+    "test-case-design",
+    "ci-cd",
+    "python",
+    "api-testing",
+    "java"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "qa-engineer"
+  },
+  {
+   "external_id": "sample-030",
+   "title": "Junior QA Engineer",
+   "company": "Kaveri Labs (Sample)",
+   "location": "Bangalore",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Kaveri Labs is hiring a Junior QA Engineer (1-3 years) in Bangalore. Plans and automates testing so software ships with confidence. You will work with Test Automation, Manual Testing, Test Case Design, Software Testing Life Cycle, Performance Testing, Selenium, Java and Git. Must-have: Test Automation, Manual Testing, Test Case Design. Nice to have: Software Testing Life Cycle, Performance Testing, Selenium, Java, Git. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "test-automation",
+    "manual-testing",
+    "test-case-design",
+    "software-testing-life-cycle",
+    "performance-testing",
+    "selenium",
+    "java",
+    "git"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "qa-engineer"
+  },
+  {
+   "external_id": "sample-031",
+   "title": "QA Engineer",
+   "company": "Banyan Health Tech (Sample)",
+   "location": "Pune",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Banyan Health Tech is hiring a QA Engineer (3-5 years) in Pune. Plans and automates testing so software ships with confidence. You will work with Test Automation, Manual Testing, Test Case Design, Attention to Detail, API Testing and Java. Must-have: Test Automation, Manual Testing, Test Case Design. Nice to have: Attention to Detail, API Testing, Java. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "test-automation",
+    "manual-testing",
+    "test-case-design",
+    "attention-to-detail",
+    "api-testing",
+    "java"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "qa-engineer"
+  },
+  {
+   "external_id": "sample-032",
+   "title": "QA Engineer",
+   "company": "Tarang Systems (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Tarang Systems is hiring a QA Engineer (3-5 years) in Chennai. Plans and automates testing so software ships with confidence. You will work with Test Automation, Manual Testing, Test Case Design, Software Testing Life Cycle, Python and CI/CD. Must-have: Test Automation, Manual Testing, Test Case Design. Nice to have: Software Testing Life Cycle, Python, CI/CD. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "test-automation",
+    "manual-testing",
+    "test-case-design",
+    "software-testing-life-cycle",
+    "python",
+    "ci-cd"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "qa-engineer"
+  },
+  {
+   "external_id": "sample-033",
+   "title": "Graduate Python Developer",
+   "company": "Monsoon Data Co (Sample)",
+   "location": "Pune",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Monsoon Data Co is hiring a Graduate Python Developer (0-1 years) in Pune. Writes clean, tested Python for web services, automation and data tooling. You will work with Python, Object-Oriented Programming, Data Structures, Linux and Django. Must-have: Python, Object-Oriented Programming, Data Structures. Nice to have: Linux, Django. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "object-oriented-programming",
+    "data-structures",
+    "linux",
+    "django"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "python-developer"
+  },
+  {
+   "external_id": "sample-034",
+   "title": "Junior Python Developer",
+   "company": "Orbit EdTech (Sample)",
+   "location": "Chennai",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Orbit EdTech is hiring a Junior Python Developer (1-3 years) in Chennai. Writes clean, tested Python for web services, automation and data tooling. You will work with Python, Object-Oriented Programming, Data Structures, REST APIs, SQL, Django, Git and Linux. Must-have: Python, Object-Oriented Programming, Data Structures. Nice to have: REST APIs, SQL, Django, Git, Linux. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "object-oriented-programming",
+    "data-structures",
+    "rest-apis",
+    "sql",
+    "django",
+    "git",
+    "linux"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "python-developer"
+  },
+  {
+   "external_id": "sample-035",
+   "title": "Python Developer",
+   "company": "Vyom Technologies (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Vyom Technologies is hiring a Python Developer (3-5 years) in Hyderabad. Writes clean, tested Python for web services, automation and data tooling. You will work with Python, Object-Oriented Programming, Data Structures, pytest and Linux. Must-have: Python, Object-Oriented Programming, Data Structures. Nice to have: pytest, Linux. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "object-oriented-programming",
+    "data-structures",
+    "pytest",
+    "linux"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "python-developer"
+  },
+  {
+   "external_id": "sample-036",
+   "title": "Graduate Python Developer",
+   "company": "Nimbus Analytics (Sample)",
+   "location": "Remote",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Nimbus Analytics is hiring a Graduate Python Developer (0-1 years) in Remote. Writes clean, tested Python for web services, automation and data tooling. You will work with Python, Object-Oriented Programming, Data Structures, Algorithms and SQL. Must-have: Python, Object-Oriented Programming, Data Structures. Nice to have: Algorithms, SQL. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "object-oriented-programming",
+    "data-structures",
+    "algorithms",
+    "sql"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "python-developer"
+  },
+  {
+   "external_id": "sample-037",
+   "title": "Graduate Cloud Engineer",
+   "company": "Indigo Byte (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Indigo Byte is hiring a Graduate Cloud Engineer (0-1 years) in Hyderabad. Designs, builds and secures infrastructure on public cloud platforms. You will work with AWS, Linux, Networking, Docker, Python and Google Cloud. Must-have: AWS, Linux, Networking. Nice to have: Docker, Python, Google Cloud. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "aws",
+    "linux",
+    "networking",
+    "docker",
+    "python",
+    "google-cloud"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "cloud-engineer"
+  },
+  {
+   "external_id": "sample-038",
+   "title": "Junior Cloud Engineer",
+   "company": "Ganga AI (Sample)",
+   "location": "Remote",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Ganga AI is hiring a Junior Cloud Engineer (1-3 years) in Remote. Designs, builds and secures infrastructure on public cloud platforms. You will work with AWS, Linux, Networking, AWS EC2, AWS S3 and Serverless. Must-have: AWS, Linux, Networking. Nice to have: AWS EC2, AWS S3, Serverless. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "aws",
+    "linux",
+    "networking",
+    "aws-ec2",
+    "aws-s3",
+    "serverless"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "cloud-engineer"
+  },
+  {
+   "external_id": "sample-039",
+   "title": "Cloud Engineer",
+   "company": "Saffron Cloud (Sample)",
+   "location": "Bangalore",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Saffron Cloud is hiring a Cloud Engineer (3-5 years) in Bangalore. Designs, builds and secures infrastructure on public cloud platforms. You will work with AWS, Linux, Networking, Microsoft Azure, AWS S3, Bash, AWS EC2 and Cloud Security. Must-have: AWS, Linux, Networking. Nice to have: Microsoft Azure, AWS S3, Bash, AWS EC2, Cloud Security. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "aws",
+    "linux",
+    "networking",
+    "microsoft-azure",
+    "aws-s3",
+    "bash",
+    "aws-ec2",
+    "cloud-security"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "cloud-engineer"
+  },
+  {
+   "external_id": "sample-040",
+   "title": "Cloud Engineer",
+   "company": "Deccan Devworks (Sample)",
+   "location": "Pune",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Deccan Devworks is hiring a Cloud Engineer (3-5 years) in Pune. Designs, builds and secures infrastructure on public cloud platforms. You will work with AWS, Linux, Networking, Google Cloud, AWS S3, Bash and AWS IAM. Must-have: AWS, Linux, Networking. Nice to have: Google Cloud, AWS S3, Bash, AWS IAM. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "aws",
+    "linux",
+    "networking",
+    "google-cloud",
+    "aws-s3",
+    "bash",
+    "aws-iam"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "cloud-engineer"
+  },
+  {
+   "external_id": "sample-041",
+   "title": "Graduate AI Engineer",
+   "company": "Tarang Systems (Sample)",
+   "location": "Bangalore",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Tarang Systems is hiring a Graduate AI Engineer (0-1 years) in Bangalore. Builds products on top of large language models: RAG, agents, evaluation and deployment. You will work with Python, Large Language Models, Retrieval-Augmented Generation, REST APIs, Embeddings and LangChain. Must-have: Python, Large Language Models, Retrieval-Augmented Generation. Nice to have: REST APIs, Embeddings, LangChain. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "large-language-models",
+    "retrieval-augmented-generation",
+    "rest-apis",
+    "embeddings",
+    "langchain"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ai-engineer"
+  },
+  {
+   "external_id": "sample-042",
+   "title": "Junior AI Engineer",
+   "company": "Coral Retail Tech (Sample)",
+   "location": "Pune",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Coral Retail Tech is hiring a Junior AI Engineer (1-3 years) in Pune. Builds products on top of large language models: RAG, agents, evaluation and deployment. You will work with Python, Large Language Models, Retrieval-Augmented Generation, AI Agents and LLM Evaluation. Must-have: Python, Large Language Models, Retrieval-Augmented Generation. Nice to have: AI Agents, LLM Evaluation. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "large-language-models",
+    "retrieval-augmented-generation",
+    "ai-agents",
+    "llm-evaluation"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ai-engineer"
+  },
+  {
+   "external_id": "sample-043",
+   "title": "AI Engineer",
+   "company": "BrightPeak Software (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] BrightPeak Software is hiring a AI Engineer (3-5 years) in Chennai. Builds products on top of large language models: RAG, agents, evaluation and deployment. You will work with Python, Large Language Models, Retrieval-Augmented Generation, AI Agents, REST APIs and Prompt Engineering. Must-have: Python, Large Language Models, Retrieval-Augmented Generation. Nice to have: AI Agents, REST APIs, Prompt Engineering. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "large-language-models",
+    "retrieval-augmented-generation",
+    "ai-agents",
+    "rest-apis",
+    "prompt-engineering"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ai-engineer"
+  },
+  {
+   "external_id": "sample-044",
+   "title": "Graduate AI Engineer",
+   "company": "Peacock Mobility (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Peacock Mobility is hiring a Graduate AI Engineer (0-1 years) in Hyderabad. Builds products on top of large language models: RAG, agents, evaluation and deployment. You will work with Python, Large Language Models, Retrieval-Augmented Generation, REST APIs and Embeddings. Must-have: Python, Large Language Models, Retrieval-Augmented Generation. Nice to have: REST APIs, Embeddings. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "python",
+    "large-language-models",
+    "retrieval-augmented-generation",
+    "rest-apis",
+    "embeddings"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "ai-engineer"
+  },
+  {
+   "external_id": "sample-045",
+   "title": "Graduate Business Analyst",
+   "company": "Nimbus Analytics (Sample)",
+   "location": "Chennai",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Nimbus Analytics is hiring a Graduate Business Analyst (0-1 years) in Chennai. Bridges business and technology by gathering requirements and analysing data. You will work with Requirements Gathering, Business Analysis, Microsoft Excel, Agile and SQL. Must-have: Requirements Gathering, Business Analysis, Microsoft Excel. Nice to have: Agile, SQL. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "requirements-gathering",
+    "business-analysis",
+    "microsoft-excel",
+    "agile",
+    "sql"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "business-analyst"
+  },
+  {
+   "external_id": "sample-046",
+   "title": "Junior Business Analyst",
+   "company": "Lotus Fintech (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Lotus Fintech is hiring a Junior Business Analyst (1-3 years) in Hyderabad. Bridges business and technology by gathering requirements and analysing data. You will work with Requirements Gathering, Business Analysis, Microsoft Excel, User Stories, Power BI and Process Mapping. Must-have: Requirements Gathering, Business Analysis, Microsoft Excel. Nice to have: User Stories, Power BI, Process Mapping. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "requirements-gathering",
+    "business-analysis",
+    "microsoft-excel",
+    "user-stories",
+    "power-bi",
+    "process-mapping"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "business-analyst"
+  },
+  {
+   "external_id": "sample-047",
+   "title": "Business Analyst",
+   "company": "Kaveri Labs (Sample)",
+   "location": "Remote",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Kaveri Labs is hiring a Business Analyst (3-5 years) in Remote. Bridges business and technology by gathering requirements and analysing data. You will work with Requirements Gathering, Business Analysis, Microsoft Excel, UML, Power BI and Process Mapping. Must-have: Requirements Gathering, Business Analysis, Microsoft Excel. Nice to have: UML, Power BI, Process Mapping. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "requirements-gathering",
+    "business-analysis",
+    "microsoft-excel",
+    "uml",
+    "power-bi",
+    "process-mapping"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "business-analyst"
+  },
+  {
+   "external_id": "sample-048",
+   "title": "Junior Business Analyst",
+   "company": "Banyan Health Tech (Sample)",
+   "location": "Bangalore",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Banyan Health Tech is hiring a Junior Business Analyst (1-3 years) in Bangalore. Bridges business and technology by gathering requirements and analysing data. You will work with Requirements Gathering, Business Analysis, Microsoft Excel, Process Mapping, SQL, Documentation, Agile and UML. Must-have: Requirements Gathering, Business Analysis, Microsoft Excel. Nice to have: Process Mapping, SQL, Documentation, Agile, UML. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "requirements-gathering",
+    "business-analysis",
+    "microsoft-excel",
+    "process-mapping",
+    "sql",
+    "documentation",
+    "agile",
+    "uml"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "business-analyst"
+  },
+  {
+   "external_id": "sample-049",
+   "title": "Graduate Mobile App Developer",
+   "company": "Deccan Devworks (Sample)",
+   "location": "Remote",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Deccan Devworks is hiring a Graduate Mobile App Developer (0-1 years) in Remote. Builds native or cross-platform mobile apps for Android and iOS. You will work with Android, Kotlin, Flutter, Firebase, Unit Testing, UI/UX Design and SQLite. Must-have: Android, Kotlin, Flutter. Nice to have: Firebase, Unit Testing, UI/UX Design, SQLite. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "android",
+    "kotlin",
+    "flutter",
+    "firebase",
+    "unit-testing",
+    "ui-ux-design",
+    "sqlite"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "mobile-developer"
+  },
+  {
+   "external_id": "sample-050",
+   "title": "Junior Mobile App Developer",
+   "company": "Monsoon Data Co (Sample)",
+   "location": "Bangalore",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Monsoon Data Co is hiring a Junior Mobile App Developer (1-3 years) in Bangalore. Builds native or cross-platform mobile apps for Android and iOS. You will work with Android, Kotlin, Flutter, React Native and REST APIs. Must-have: Android, Kotlin, Flutter. Nice to have: React Native, REST APIs. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "android",
+    "kotlin",
+    "flutter",
+    "react-native",
+    "rest-apis"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "mobile-developer"
+  },
+  {
+   "external_id": "sample-051",
+   "title": "Mobile App Developer",
+   "company": "Orbit EdTech (Sample)",
+   "location": "Pune",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Orbit EdTech is hiring a Mobile App Developer (3-5 years) in Pune. Builds native or cross-platform mobile apps for Android and iOS. You will work with Android, Kotlin, Flutter, Git, React Native, Dart, SQLite and Firebase. Must-have: Android, Kotlin, Flutter. Nice to have: Git, React Native, Dart, SQLite, Firebase. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "android",
+    "kotlin",
+    "flutter",
+    "git",
+    "react-native",
+    "dart",
+    "sqlite",
+    "firebase"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "mobile-developer"
+  },
+  {
+   "external_id": "sample-052",
+   "title": "Mobile App Developer",
+   "company": "Vyom Technologies (Sample)",
+   "location": "Chennai",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Vyom Technologies is hiring a Mobile App Developer (3-5 years) in Chennai. Builds native or cross-platform mobile apps for Android and iOS. You will work with Android, Kotlin, Flutter, Object-Oriented Programming, Firebase, Unit Testing, UI/UX Design and Dart. Must-have: Android, Kotlin, Flutter. Nice to have: Object-Oriented Programming, Firebase, Unit Testing, UI/UX Design, Dart. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "android",
+    "kotlin",
+    "flutter",
+    "object-oriented-programming",
+    "firebase",
+    "unit-testing",
+    "ui-ux-design",
+    "dart"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "mobile-developer"
+  },
+  {
+   "external_id": "sample-053",
+   "title": "Graduate Data Engineer",
+   "company": "Peacock Mobility (Sample)",
+   "location": "Pune",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Peacock Mobility is hiring a Graduate Data Engineer (0-1 years) in Pune. Builds reliable pipelines and warehouses that move and model data at scale. You will work with SQL, Python, ETL, Apache Airflow, PostgreSQL and Docker. Must-have: SQL, Python, ETL. Nice to have: Apache Airflow, PostgreSQL, Docker. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "python",
+    "etl",
+    "apache-airflow",
+    "postgresql",
+    "docker"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-engineer"
+  },
+  {
+   "external_id": "sample-054",
+   "title": "Junior Data Engineer",
+   "company": "Indigo Byte (Sample)",
+   "location": "Chennai",
+   "experience_level": "junior",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Indigo Byte is hiring a Junior Data Engineer (1-3 years) in Chennai. Builds reliable pipelines and warehouses that move and model data at scale. You will work with SQL, Python, ETL, Apache Spark and Docker. Must-have: SQL, Python, ETL. Nice to have: Apache Spark, Docker. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "python",
+    "etl",
+    "apache-spark",
+    "docker"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-engineer"
+  },
+  {
+   "external_id": "sample-055",
+   "title": "Data Engineer",
+   "company": "Ganga AI (Sample)",
+   "location": "Hyderabad",
+   "experience_level": "mid",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Ganga AI is hiring a Data Engineer (3-5 years) in Hyderabad. Builds reliable pipelines and warehouses that move and model data at scale. You will work with SQL, Python, ETL, Apache Airflow and AWS. Must-have: SQL, Python, ETL. Nice to have: Apache Airflow, AWS. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "python",
+    "etl",
+    "apache-airflow",
+    "aws"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-engineer"
+  },
+  {
+   "external_id": "sample-056",
+   "title": "Graduate Data Engineer",
+   "company": "Saffron Cloud (Sample)",
+   "location": "Remote",
+   "experience_level": "fresher",
+   "description": "[SAMPLE DATA - synthetic listing for demo purposes] Saffron Cloud is hiring a Graduate Data Engineer (0-1 years) in Remote. Builds reliable pipelines and warehouses that move and model data at scale. You will work with SQL, Python, ETL, PostgreSQL, Git, AWS, dbt and Apache Spark. Must-have: SQL, Python, ETL. Nice to have: PostgreSQL, Git, AWS, dbt, Apache Spark. We value clear communication, ownership and a willingness to learn.",
+   "skills": [
+    "sql",
+    "python",
+    "etl",
+    "postgresql",
+    "git",
+    "aws",
+    "dbt",
+    "apache-spark"
+   ],
+   "url": null,
+   "is_sample": true,
+   "role_slug": "data-engineer"
+  }
+ ]
+}

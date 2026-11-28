@@ -1,0 +1,228 @@
+{
+  "role": "data-analyst",
+  "questions": [
+    {
+      "id": "data-analyst-01",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "data-analyst-02",
+      "skill": "sql",
+      "difficulty": "medium",
+      "question": "Explain GROUP BY with HAVING and how it differs from WHERE.",
+      "key_points": [
+        "aggregate",
+        "filter",
+        "groups",
+        "before",
+        "after"
+      ]
+    },
+    {
+      "id": "data-analyst-03",
+      "skill": "sql",
+      "difficulty": "medium",
+      "question": "What are window functions? Give an example with ROW_NUMBER or a running total.",
+      "key_points": [
+        "over",
+        "partition by",
+        "order by",
+        "running total",
+        "rank"
+      ]
+    },
+    {
+      "id": "data-analyst-04",
+      "skill": "sql",
+      "difficulty": "hard",
+      "question": "How would you find duplicate records in a table and remove them?",
+      "key_points": [
+        "group by",
+        "having count",
+        "row_number",
+        "delete",
+        "primary key"
+      ]
+    },
+    {
+      "id": "data-analyst-05",
+      "skill": "microsoft-excel",
+      "difficulty": "easy",
+      "question": "When would you use XLOOKUP or VLOOKUP versus INDEX-MATCH?",
+      "key_points": [
+        "lookup",
+        "column",
+        "exact match",
+        "left",
+        "flexible"
+      ]
+    },
+    {
+      "id": "data-analyst-06",
+      "skill": "microsoft-excel",
+      "difficulty": "easy",
+      "question": "How do pivot tables help in analysis?",
+      "key_points": [
+        "summarize",
+        "aggregate",
+        "group",
+        "filter",
+        "drag"
+      ]
+    },
+    {
+      "id": "data-analyst-07",
+      "skill": "statistics",
+      "difficulty": "easy",
+      "question": "Explain mean, median and mode and when the median is the better summary.",
+      "key_points": [
+        "outliers",
+        "skewed",
+        "central tendency",
+        "average"
+      ]
+    },
+    {
+      "id": "data-analyst-08",
+      "skill": "hypothesis-testing",
+      "difficulty": "medium",
+      "question": "What is a p-value and how would you explain it to a manager?",
+      "key_points": [
+        "null hypothesis",
+        "probability",
+        "significance",
+        "evidence",
+        "0.05"
+      ]
+    },
+    {
+      "id": "data-analyst-09",
+      "skill": "hypothesis-testing",
+      "difficulty": "medium",
+      "question": "How would you design and analyse an A/B test?",
+      "key_points": [
+        "control",
+        "variant",
+        "sample size",
+        "randomization",
+        "significance",
+        "metric"
+      ]
+    },
+    {
+      "id": "data-analyst-10",
+      "skill": "data-cleaning",
+      "difficulty": "easy",
+      "question": "How do you handle missing values in a dataset?",
+      "key_points": [
+        "drop",
+        "impute",
+        "mean",
+        "median",
+        "flag",
+        "reason"
+      ]
+    },
+    {
+      "id": "data-analyst-11",
+      "skill": "data-visualization",
+      "difficulty": "easy",
+      "question": "How do you choose the right chart for your data?",
+      "key_points": [
+        "comparison",
+        "trend",
+        "distribution",
+        "bar",
+        "line",
+        "audience"
+      ]
+    },
+    {
+      "id": "data-analyst-12",
+      "skill": "power-bi",
+      "difficulty": "medium",
+      "question": "What is the difference between a calculated column and a measure in Power BI?",
+      "key_points": [
+        "row context",
+        "filter context",
+        "dax",
+        "storage",
+        "aggregation"
+      ]
+    },
+    {
+      "id": "data-analyst-13",
+      "skill": "tableau",
+      "difficulty": "medium",
+      "question": "Explain dimensions vs. measures and discrete vs. continuous fields in Tableau.",
+      "key_points": [
+        "categorical",
+        "numeric",
+        "blue",
+        "green",
+        "aggregation"
+      ]
+    },
+    {
+      "id": "data-analyst-14",
+      "skill": "exploratory-data-analysis",
+      "difficulty": "medium",
+      "question": "Walk me through your first hour with a new dataset.",
+      "key_points": [
+        "shape",
+        "types",
+        "missing",
+        "distribution",
+        "outliers",
+        "questions"
+      ]
+    },
+    {
+      "id": "data-analyst-15",
+      "skill": "data-storytelling",
+      "difficulty": "medium",
+      "question": "Tell me about a time your analysis changed a decision. How did you present it?",
+      "key_points": [
+        "audience",
+        "insight",
+        "recommendation",
+        "impact",
+        "visual"
+      ]
+    },
+    {
+      "id": "data-analyst-16",
+      "skill": "statistics",
+      "difficulty": "medium",
+      "question": "What is the difference between correlation and causation? Give an example.",
+      "key_points": [
+        "confounding",
+        "experiment",
+        "relationship",
+        "spurious"
+      ]
+    },
+    {
+      "id": "data-analyst-17",
+      "skill": "pandas",
+      "difficulty": "easy",
+      "question": "How do you merge two DataFrames and what join types exist?",
+      "key_points": [
+        "merge",
+        "on",
+        "how",
+        "inner",
+        "left",
+        "outer"
+      ]
+    }
+  ]
+}

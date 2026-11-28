@@ -1,0 +1,212 @@
+{
+  "role": "full-stack-developer",
+  "questions": [
+    {
+      "id": "full-stack-developer-01",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "full-stack-developer-02",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "full-stack-developer-03",
+      "skill": "javascript",
+      "difficulty": "medium",
+      "question": "Explain promises and async/await, and how errors propagate.",
+      "key_points": [
+        "then",
+        "catch",
+        "await",
+        "try",
+        "reject"
+      ]
+    },
+    {
+      "id": "full-stack-developer-04",
+      "skill": "react",
+      "difficulty": "medium",
+      "question": "How do you manage server state vs. client state in a React app?",
+      "key_points": [
+        "react query",
+        "cache",
+        "zustand",
+        "context",
+        "refetch"
+      ]
+    },
+    {
+      "id": "full-stack-developer-05",
+      "skill": "node-js",
+      "difficulty": "medium",
+      "question": "Why is Node.js single-threaded yet able to handle many connections?",
+      "key_points": [
+        "event loop",
+        "non-blocking",
+        "i/o",
+        "libuv",
+        "callbacks"
+      ]
+    },
+    {
+      "id": "full-stack-developer-06",
+      "skill": "node-js",
+      "difficulty": "medium",
+      "question": "How do you structure an Express app with middleware and error handling?",
+      "key_points": [
+        "middleware",
+        "router",
+        "next",
+        "error handler",
+        "layers"
+      ]
+    },
+    {
+      "id": "full-stack-developer-07",
+      "skill": "authentication",
+      "difficulty": "medium",
+      "question": "Where should a SPA store auth tokens and why?",
+      "key_points": [
+        "httponly cookie",
+        "memory",
+        "xss",
+        "csrf",
+        "localstorage"
+      ]
+    },
+    {
+      "id": "full-stack-developer-08",
+      "skill": "rest-apis",
+      "difficulty": "easy",
+      "question": "Explain CORS and why browsers enforce it.",
+      "key_points": [
+        "origin",
+        "preflight",
+        "headers",
+        "same-origin",
+        "credentials"
+      ]
+    },
+    {
+      "id": "full-stack-developer-09",
+      "skill": "postgresql",
+      "difficulty": "medium",
+      "question": "SQL vs. NoSQL (MongoDB): how do you choose?",
+      "key_points": [
+        "schema",
+        "relations",
+        "transactions",
+        "scale",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "full-stack-developer-10",
+      "skill": "system-design",
+      "difficulty": "hard",
+      "question": "Design a real-time chat feature end-to-end.",
+      "key_points": [
+        "websockets",
+        "persistence",
+        "fan-out",
+        "presence",
+        "scale"
+      ]
+    },
+    {
+      "id": "full-stack-developer-11",
+      "skill": "docker",
+      "difficulty": "easy",
+      "question": "How would you containerise a frontend and backend for local development?",
+      "key_points": [
+        "docker compose",
+        "services",
+        "volumes",
+        "networks",
+        "env"
+      ]
+    },
+    {
+      "id": "full-stack-developer-12",
+      "skill": "unit-testing",
+      "difficulty": "medium",
+      "question": "What is the testing pyramid?",
+      "key_points": [
+        "unit",
+        "integration",
+        "e2e",
+        "fast",
+        "cost"
+      ]
+    },
+    {
+      "id": "full-stack-developer-13",
+      "skill": "ci-cd",
+      "difficulty": "easy",
+      "question": "What should a basic CI pipeline for a web app include?",
+      "key_points": [
+        "lint",
+        "test",
+        "build",
+        "deploy",
+        "cache"
+      ]
+    },
+    {
+      "id": "full-stack-developer-14",
+      "skill": "mongodb",
+      "difficulty": "medium",
+      "question": "When would you embed documents vs. reference them in MongoDB?",
+      "key_points": [
+        "embedding",
+        "references",
+        "one-to-many",
+        "size",
+        "query pattern"
+      ]
+    },
+    {
+      "id": "full-stack-developer-15",
+      "skill": "css",
+      "difficulty": "easy",
+      "question": "How do you avoid CSS conflicts in a large app?",
+      "key_points": [
+        "modules",
+        "bem",
+        "tailwind",
+        "scoping",
+        "specificity"
+      ]
+    },
+    {
+      "id": "full-stack-developer-16",
+      "skill": "typescript",
+      "difficulty": "easy",
+      "question": "What benefits does TypeScript bring to a full-stack codebase?",
+      "key_points": [
+        "types",
+        "shared",
+        "refactoring",
+        "errors",
+        "compile time"
+      ]
+    }
+  ]
+}

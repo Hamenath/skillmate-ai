@@ -1,0 +1,210 @@
+{
+  "role": "business-analyst",
+  "questions": [
+    {
+      "id": "business-analyst-01",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "business-analyst-02",
+      "skill": "requirements-gathering",
+      "difficulty": "easy",
+      "question": "How do you gather requirements from stakeholders?",
+      "key_points": [
+        "interviews",
+        "workshops",
+        "observation",
+        "documents",
+        "questionnaires"
+      ]
+    },
+    {
+      "id": "business-analyst-03",
+      "skill": "requirements-gathering",
+      "difficulty": "medium",
+      "question": "Functional vs. non-functional requirements, with examples.",
+      "key_points": [
+        "behaviour",
+        "performance",
+        "security",
+        "usability",
+        "examples"
+      ]
+    },
+    {
+      "id": "business-analyst-04",
+      "skill": "user-stories",
+      "difficulty": "easy",
+      "question": "Write a user story with acceptance criteria for password reset.",
+      "key_points": [
+        "as a",
+        "i want",
+        "so that",
+        "given",
+        "when",
+        "then"
+      ]
+    },
+    {
+      "id": "business-analyst-05",
+      "skill": "stakeholder-management",
+      "difficulty": "medium",
+      "question": "How do you handle conflicting requirements from two stakeholders?",
+      "key_points": [
+        "priorities",
+        "business value",
+        "facilitate",
+        "trade-offs",
+        "escalate"
+      ]
+    },
+    {
+      "id": "business-analyst-06",
+      "skill": "process-mapping",
+      "difficulty": "medium",
+      "question": "What is an as-is vs. to-be process map?",
+      "key_points": [
+        "current state",
+        "future state",
+        "gaps",
+        "bpmn",
+        "improvement"
+      ]
+    },
+    {
+      "id": "business-analyst-07",
+      "skill": "business-analysis",
+      "difficulty": "medium",
+      "question": "Explain gap analysis with an example.",
+      "key_points": [
+        "current",
+        "desired",
+        "gap",
+        "actions"
+      ]
+    },
+    {
+      "id": "business-analyst-08",
+      "skill": "agile",
+      "difficulty": "easy",
+      "question": "What is the role of a BA in a Scrum team?",
+      "key_points": [
+        "backlog",
+        "refinement",
+        "product owner",
+        "stories",
+        "clarify"
+      ]
+    },
+    {
+      "id": "business-analyst-09",
+      "skill": "uml",
+      "difficulty": "easy",
+      "question": "When would you use a use case diagram vs. a sequence diagram?",
+      "key_points": [
+        "actors",
+        "interactions",
+        "order",
+        "messages"
+      ]
+    },
+    {
+      "id": "business-analyst-10",
+      "skill": "microsoft-excel",
+      "difficulty": "easy",
+      "question": "How would you analyse monthly sales in Excel?",
+      "key_points": [
+        "pivot",
+        "charts",
+        "sumifs",
+        "trend",
+        "conditional formatting"
+      ]
+    },
+    {
+      "id": "business-analyst-11",
+      "skill": "sql",
+      "difficulty": "medium",
+      "question": "Write a query to find the top 5 customers by revenue last quarter.",
+      "key_points": [
+        "sum",
+        "group by",
+        "order by",
+        "limit",
+        "where date"
+      ]
+    },
+    {
+      "id": "business-analyst-12",
+      "skill": "data-visualization",
+      "difficulty": "easy",
+      "question": "How do you design a dashboard for executives?",
+      "key_points": [
+        "kpis",
+        "simple",
+        "audience",
+        "trend",
+        "action"
+      ]
+    },
+    {
+      "id": "business-analyst-13",
+      "skill": "communication",
+      "difficulty": "medium",
+      "question": "How do you explain a technical constraint to a business stakeholder?",
+      "key_points": [
+        "plain language",
+        "impact",
+        "options",
+        "analogy"
+      ]
+    },
+    {
+      "id": "business-analyst-14",
+      "skill": "documentation",
+      "difficulty": "easy",
+      "question": "What goes into a business requirements document?",
+      "key_points": [
+        "scope",
+        "objectives",
+        "requirements",
+        "assumptions",
+        "sign-off"
+      ]
+    },
+    {
+      "id": "business-analyst-15",
+      "skill": "business-analysis",
+      "difficulty": "medium",
+      "question": "How do you measure whether a delivered feature was successful?",
+      "key_points": [
+        "kpi",
+        "baseline",
+        "adoption",
+        "feedback",
+        "roi"
+      ]
+    },
+    {
+      "id": "business-analyst-16",
+      "skill": "requirements-gathering",
+      "difficulty": "medium",
+      "question": "How do you handle scope creep?",
+      "key_points": [
+        "change request",
+        "impact",
+        "prioritize",
+        "baseline",
+        "stakeholders"
+      ]
+    }
+  ]
+}

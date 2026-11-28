@@ -1,0 +1,212 @@
+{
+  "role": "data-engineer",
+  "questions": [
+    {
+      "id": "data-engineer-01",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain how Python generators work and why they are memory efficient.",
+      "key_points": [
+        "yield",
+        "lazy",
+        "iterator",
+        "memory",
+        "next"
+      ]
+    },
+    {
+      "id": "data-engineer-02",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "data-engineer-03",
+      "skill": "etl",
+      "difficulty": "easy",
+      "question": "ETL vs. ELT: what is the difference and when do you use each?",
+      "key_points": [
+        "transform",
+        "load",
+        "warehouse",
+        "compute",
+        "raw"
+      ]
+    },
+    {
+      "id": "data-engineer-04",
+      "skill": "data-warehousing",
+      "difficulty": "medium",
+      "question": "Explain star schema, fact and dimension tables.",
+      "key_points": [
+        "fact",
+        "dimension",
+        "grain",
+        "foreign keys",
+        "denormalized"
+      ]
+    },
+    {
+      "id": "data-engineer-05",
+      "skill": "data-warehousing",
+      "difficulty": "medium",
+      "question": "What are slowly changing dimensions? Explain type 2.",
+      "key_points": [
+        "history",
+        "effective date",
+        "new row",
+        "current flag"
+      ]
+    },
+    {
+      "id": "data-engineer-06",
+      "skill": "apache-spark",
+      "difficulty": "medium",
+      "question": "Explain transformations vs. actions and lazy evaluation in Spark.",
+      "key_points": [
+        "lazy",
+        "dag",
+        "action",
+        "collect",
+        "transformation"
+      ]
+    },
+    {
+      "id": "data-engineer-07",
+      "skill": "apache-spark",
+      "difficulty": "hard",
+      "question": "How do you handle data skew in Spark joins?",
+      "key_points": [
+        "skew",
+        "salting",
+        "broadcast",
+        "partitions",
+        "repartition"
+      ]
+    },
+    {
+      "id": "data-engineer-08",
+      "skill": "apache-airflow",
+      "difficulty": "medium",
+      "question": "What is a DAG in Airflow and how do you make tasks idempotent?",
+      "key_points": [
+        "dag",
+        "tasks",
+        "dependencies",
+        "idempotent",
+        "retries",
+        "backfill"
+      ]
+    },
+    {
+      "id": "data-engineer-09",
+      "skill": "apache-kafka",
+      "difficulty": "medium",
+      "question": "Explain topics, partitions and consumer groups in Kafka.",
+      "key_points": [
+        "topic",
+        "partition",
+        "offset",
+        "consumer group",
+        "ordering"
+      ]
+    },
+    {
+      "id": "data-engineer-10",
+      "skill": "sql",
+      "difficulty": "hard",
+      "question": "How would you deduplicate an event table keeping the latest record per key?",
+      "key_points": [
+        "row_number",
+        "partition by",
+        "order by",
+        "qualify",
+        "latest"
+      ]
+    },
+    {
+      "id": "data-engineer-11",
+      "skill": "database-design",
+      "difficulty": "medium",
+      "question": "Normalization vs. denormalization: trade-offs.",
+      "key_points": [
+        "redundancy",
+        "joins",
+        "read performance",
+        "integrity"
+      ]
+    },
+    {
+      "id": "data-engineer-12",
+      "skill": "dbt",
+      "difficulty": "easy",
+      "question": "What problems does dbt solve?",
+      "key_points": [
+        "sql models",
+        "tests",
+        "documentation",
+        "lineage",
+        "version control"
+      ]
+    },
+    {
+      "id": "data-engineer-13",
+      "skill": "data-governance",
+      "difficulty": "medium",
+      "question": "How do you ensure data quality in a pipeline?",
+      "key_points": [
+        "validation",
+        "tests",
+        "null checks",
+        "freshness",
+        "alerts",
+        "contracts"
+      ]
+    },
+    {
+      "id": "data-engineer-14",
+      "skill": "aws",
+      "difficulty": "medium",
+      "question": "Which AWS services would you use for a data lake?",
+      "key_points": [
+        "s3",
+        "glue",
+        "athena",
+        "lake formation",
+        "partitioning"
+      ]
+    },
+    {
+      "id": "data-engineer-15",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "How do you process a file too large to fit in memory?",
+      "key_points": [
+        "chunks",
+        "streaming",
+        "generators",
+        "dask",
+        "spark"
+      ]
+    },
+    {
+      "id": "data-engineer-16",
+      "skill": "etl",
+      "difficulty": "medium",
+      "question": "Batch vs. streaming processing: when to choose which?",
+      "key_points": [
+        "latency",
+        "volume",
+        "complexity",
+        "real-time",
+        "cost"
+      ]
+    }
+  ]
+}

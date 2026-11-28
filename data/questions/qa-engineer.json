@@ -1,0 +1,209 @@
+{
+  "role": "qa-engineer",
+  "questions": [
+    {
+      "id": "qa-engineer-01",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "qa-engineer-02",
+      "skill": "manual-testing",
+      "difficulty": "easy",
+      "question": "What is the difference between verification and validation?",
+      "key_points": [
+        "building right",
+        "right product",
+        "reviews",
+        "testing"
+      ]
+    },
+    {
+      "id": "qa-engineer-03",
+      "skill": "software-testing-life-cycle",
+      "difficulty": "easy",
+      "question": "Walk through the software testing life cycle.",
+      "key_points": [
+        "requirements",
+        "planning",
+        "design",
+        "execution",
+        "closure"
+      ]
+    },
+    {
+      "id": "qa-engineer-04",
+      "skill": "test-case-design",
+      "difficulty": "medium",
+      "question": "Explain boundary value analysis and equivalence partitioning with an example.",
+      "key_points": [
+        "boundaries",
+        "partitions",
+        "valid",
+        "invalid",
+        "edge"
+      ]
+    },
+    {
+      "id": "qa-engineer-05",
+      "skill": "test-case-design",
+      "difficulty": "easy",
+      "question": "Write test cases for a login page.",
+      "key_points": [
+        "valid",
+        "invalid",
+        "empty",
+        "lockout",
+        "security",
+        "case sensitivity"
+      ]
+    },
+    {
+      "id": "qa-engineer-06",
+      "skill": "bug-tracking",
+      "difficulty": "easy",
+      "question": "What makes a good bug report?",
+      "key_points": [
+        "steps",
+        "expected",
+        "actual",
+        "environment",
+        "severity",
+        "screenshots"
+      ]
+    },
+    {
+      "id": "qa-engineer-07",
+      "skill": "bug-tracking",
+      "difficulty": "medium",
+      "question": "Severity vs. priority: give an example of high severity, low priority.",
+      "key_points": [
+        "impact",
+        "urgency",
+        "business",
+        "example"
+      ]
+    },
+    {
+      "id": "qa-engineer-08",
+      "skill": "test-automation",
+      "difficulty": "medium",
+      "question": "What should and should not be automated?",
+      "key_points": [
+        "regression",
+        "repetitive",
+        "stable",
+        "exploratory",
+        "roi"
+      ]
+    },
+    {
+      "id": "qa-engineer-09",
+      "skill": "selenium",
+      "difficulty": "medium",
+      "question": "Explain the Page Object Model.",
+      "key_points": [
+        "page classes",
+        "locators",
+        "reuse",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "qa-engineer-10",
+      "skill": "selenium",
+      "difficulty": "medium",
+      "question": "How do you handle flaky tests and dynamic waits?",
+      "key_points": [
+        "explicit wait",
+        "implicit",
+        "retry",
+        "stable locators",
+        "sleep"
+      ]
+    },
+    {
+      "id": "qa-engineer-11",
+      "skill": "api-testing",
+      "difficulty": "medium",
+      "question": "How do you test a REST API? Which checks do you include?",
+      "key_points": [
+        "status code",
+        "schema",
+        "headers",
+        "negative",
+        "auth",
+        "performance"
+      ]
+    },
+    {
+      "id": "qa-engineer-12",
+      "skill": "performance-testing",
+      "difficulty": "medium",
+      "question": "Load testing vs. stress testing vs. soak testing.",
+      "key_points": [
+        "expected load",
+        "breaking point",
+        "duration",
+        "memory leak"
+      ]
+    },
+    {
+      "id": "qa-engineer-13",
+      "skill": "regression-testing",
+      "difficulty": "easy",
+      "question": "What is regression testing and how do you choose the regression suite?",
+      "key_points": [
+        "changes",
+        "existing",
+        "risk",
+        "critical paths"
+      ]
+    },
+    {
+      "id": "qa-engineer-14",
+      "skill": "ci-cd",
+      "difficulty": "medium",
+      "question": "How do you integrate automated tests into CI?",
+      "key_points": [
+        "pipeline",
+        "parallel",
+        "reports",
+        "gating",
+        "headless"
+      ]
+    },
+    {
+      "id": "qa-engineer-15",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "How would you use SQL to verify data after a test?",
+      "key_points": [
+        "select",
+        "where",
+        "count",
+        "join",
+        "assert"
+      ]
+    },
+    {
+      "id": "qa-engineer-16",
+      "skill": "attention-to-detail",
+      "difficulty": "easy",
+      "question": "Tell me about a hard-to-find bug you discovered.",
+      "key_points": [
+        "reproduce",
+        "root cause",
+        "steps",
+        "impact"
+      ]
+    }
+  ]
+}

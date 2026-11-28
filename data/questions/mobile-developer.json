@@ -1,0 +1,209 @@
+{
+  "role": "mobile-developer",
+  "questions": [
+    {
+      "id": "mobile-developer-01",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "mobile-developer-02",
+      "skill": "android",
+      "difficulty": "easy",
+      "question": "Explain the Android activity lifecycle.",
+      "key_points": [
+        "oncreate",
+        "onstart",
+        "onresume",
+        "onpause",
+        "onstop",
+        "ondestroy"
+      ]
+    },
+    {
+      "id": "mobile-developer-03",
+      "skill": "android",
+      "difficulty": "medium",
+      "question": "How do you handle configuration changes like screen rotation?",
+      "key_points": [
+        "viewmodel",
+        "saved state",
+        "recreate",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "mobile-developer-04",
+      "skill": "kotlin",
+      "difficulty": "easy",
+      "question": "What are Kotlin null-safety features?",
+      "key_points": [
+        "nullable",
+        "?.",
+        "?:",
+        "!!",
+        "smart cast"
+      ]
+    },
+    {
+      "id": "mobile-developer-05",
+      "skill": "kotlin",
+      "difficulty": "medium",
+      "question": "Explain Kotlin coroutines and structured concurrency.",
+      "key_points": [
+        "suspend",
+        "scope",
+        "dispatcher",
+        "cancellation",
+        "launch"
+      ]
+    },
+    {
+      "id": "mobile-developer-06",
+      "skill": "flutter",
+      "difficulty": "easy",
+      "question": "Stateless vs. stateful widgets in Flutter?",
+      "key_points": [
+        "state",
+        "setstate",
+        "rebuild",
+        "immutable"
+      ]
+    },
+    {
+      "id": "mobile-developer-07",
+      "skill": "flutter",
+      "difficulty": "medium",
+      "question": "How do you manage state in a Flutter app?",
+      "key_points": [
+        "provider",
+        "riverpod",
+        "bloc",
+        "setstate",
+        "scalability"
+      ]
+    },
+    {
+      "id": "mobile-developer-08",
+      "skill": "react-native",
+      "difficulty": "medium",
+      "question": "How does React Native render native UI?",
+      "key_points": [
+        "bridge",
+        "native components",
+        "javascript",
+        "new architecture"
+      ]
+    },
+    {
+      "id": "mobile-developer-09",
+      "skill": "rest-apis",
+      "difficulty": "medium",
+      "question": "How do you handle offline mode and network errors in a mobile app?",
+      "key_points": [
+        "cache",
+        "retry",
+        "local database",
+        "sync",
+        "connectivity"
+      ]
+    },
+    {
+      "id": "mobile-developer-10",
+      "skill": "sqlite",
+      "difficulty": "easy",
+      "question": "When would you use local storage like SQLite/Room vs. shared preferences?",
+      "key_points": [
+        "structured",
+        "key-value",
+        "queries",
+        "size"
+      ]
+    },
+    {
+      "id": "mobile-developer-11",
+      "skill": "firebase",
+      "difficulty": "easy",
+      "question": "What Firebase services would you use in a chat app?",
+      "key_points": [
+        "authentication",
+        "firestore",
+        "cloud messaging",
+        "rules"
+      ]
+    },
+    {
+      "id": "mobile-developer-12",
+      "skill": "ui-ux-design",
+      "difficulty": "medium",
+      "question": "How do you design for different screen sizes and accessibility?",
+      "key_points": [
+        "constraints",
+        "dp",
+        "content description",
+        "contrast",
+        "font scaling"
+      ]
+    },
+    {
+      "id": "mobile-developer-13",
+      "skill": "unit-testing",
+      "difficulty": "medium",
+      "question": "How do you test mobile apps?",
+      "key_points": [
+        "unit",
+        "ui tests",
+        "espresso",
+        "mock",
+        "emulator"
+      ]
+    },
+    {
+      "id": "mobile-developer-14",
+      "skill": "object-oriented-programming",
+      "difficulty": "easy",
+      "question": "Explain MVVM architecture.",
+      "key_points": [
+        "model",
+        "view",
+        "viewmodel",
+        "binding",
+        "separation"
+      ]
+    },
+    {
+      "id": "mobile-developer-15",
+      "skill": "android",
+      "difficulty": "medium",
+      "question": "How do you improve app startup time and reduce battery usage?",
+      "key_points": [
+        "lazy",
+        "background",
+        "workmanager",
+        "profiling",
+        "wake locks"
+      ]
+    },
+    {
+      "id": "mobile-developer-16",
+      "skill": "dart",
+      "difficulty": "easy",
+      "question": "What are futures and async/await in Dart?",
+      "key_points": [
+        "future",
+        "await",
+        "async",
+        "then",
+        "error"
+      ]
+    }
+  ]
+}

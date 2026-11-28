@@ -1,0 +1,244 @@
+{
+  "role": "ml-engineer",
+  "questions": [
+    {
+      "id": "ml-engineer-01",
+      "skill": "python",
+      "difficulty": "easy",
+      "question": "What is the difference between a list and a tuple in Python, and when would you use each?",
+      "key_points": [
+        "mutable",
+        "immutable",
+        "hashable",
+        "dictionary key",
+        "performance"
+      ]
+    },
+    {
+      "id": "ml-engineer-02",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain how Python generators work and why they are memory efficient.",
+      "key_points": [
+        "yield",
+        "lazy",
+        "iterator",
+        "memory",
+        "next"
+      ]
+    },
+    {
+      "id": "ml-engineer-03",
+      "skill": "machine-learning",
+      "difficulty": "easy",
+      "question": "Explain the bias-variance trade-off.",
+      "key_points": [
+        "underfitting",
+        "overfitting",
+        "complexity",
+        "generalization",
+        "error"
+      ]
+    },
+    {
+      "id": "ml-engineer-04",
+      "skill": "machine-learning",
+      "difficulty": "medium",
+      "question": "How do you detect and handle overfitting?",
+      "key_points": [
+        "validation",
+        "regularization",
+        "cross-validation",
+        "more data",
+        "early stopping",
+        "dropout"
+      ]
+    },
+    {
+      "id": "ml-engineer-05",
+      "skill": "model-evaluation",
+      "difficulty": "medium",
+      "question": "When would you prefer precision-recall over ROC-AUC?",
+      "key_points": [
+        "imbalanced",
+        "positive class",
+        "precision",
+        "recall",
+        "false positives"
+      ]
+    },
+    {
+      "id": "ml-engineer-06",
+      "skill": "scikit-learn",
+      "difficulty": "easy",
+      "question": "What does a scikit-learn Pipeline give you and why does it prevent data leakage?",
+      "key_points": [
+        "fit",
+        "transform",
+        "leakage",
+        "cross-validation",
+        "preprocessing"
+      ]
+    },
+    {
+      "id": "ml-engineer-07",
+      "skill": "deep-learning",
+      "difficulty": "medium",
+      "question": "What is the vanishing gradient problem and how is it mitigated?",
+      "key_points": [
+        "backpropagation",
+        "relu",
+        "residual",
+        "normalization",
+        "initialization"
+      ]
+    },
+    {
+      "id": "ml-engineer-08",
+      "skill": "pytorch",
+      "difficulty": "medium",
+      "question": "Walk through a PyTorch training loop step by step.",
+      "key_points": [
+        "forward",
+        "loss",
+        "backward",
+        "optimizer",
+        "zero_grad",
+        "step"
+      ]
+    },
+    {
+      "id": "ml-engineer-09",
+      "skill": "deep-learning",
+      "difficulty": "medium",
+      "question": "What is batch normalization and why does it help?",
+      "key_points": [
+        "normalize",
+        "activations",
+        "training speed",
+        "stability",
+        "mini-batch"
+      ]
+    },
+    {
+      "id": "ml-engineer-10",
+      "skill": "statistics",
+      "difficulty": "easy",
+      "question": "What is the difference between L1 and L2 regularization?",
+      "key_points": [
+        "sparse",
+        "lasso",
+        "ridge",
+        "penalty",
+        "weights"
+      ]
+    },
+    {
+      "id": "ml-engineer-11",
+      "skill": "mlops",
+      "difficulty": "medium",
+      "question": "How would you monitor a model in production?",
+      "key_points": [
+        "drift",
+        "latency",
+        "metrics",
+        "alerts",
+        "retraining",
+        "logging"
+      ]
+    },
+    {
+      "id": "ml-engineer-12",
+      "skill": "model-deployment",
+      "difficulty": "medium",
+      "question": "How would you serve a model behind an API with low latency?",
+      "key_points": [
+        "batching",
+        "caching",
+        "load",
+        "container",
+        "quantization",
+        "async"
+      ]
+    },
+    {
+      "id": "ml-engineer-13",
+      "skill": "feature-engineering",
+      "difficulty": "medium",
+      "question": "How do you handle categorical features with high cardinality?",
+      "key_points": [
+        "one-hot",
+        "target encoding",
+        "hashing",
+        "embeddings",
+        "leakage"
+      ]
+    },
+    {
+      "id": "ml-engineer-14",
+      "skill": "machine-learning",
+      "difficulty": "hard",
+      "question": "How do you deal with a heavily imbalanced dataset?",
+      "key_points": [
+        "resampling",
+        "class weights",
+        "smote",
+        "metrics",
+        "threshold"
+      ]
+    },
+    {
+      "id": "ml-engineer-15",
+      "skill": "docker",
+      "difficulty": "easy",
+      "question": "Why containerize an ML model and what goes into its Dockerfile?",
+      "key_points": [
+        "reproducible",
+        "dependencies",
+        "base image",
+        "layers",
+        "environment"
+      ]
+    },
+    {
+      "id": "ml-engineer-16",
+      "skill": "linear-algebra",
+      "difficulty": "medium",
+      "question": "Explain PCA intuitively and when you would use it.",
+      "key_points": [
+        "variance",
+        "eigenvectors",
+        "dimensionality",
+        "projection",
+        "components"
+      ]
+    },
+    {
+      "id": "ml-engineer-17",
+      "skill": "machine-learning",
+      "difficulty": "medium",
+      "question": "Compare random forests and gradient boosting.",
+      "key_points": [
+        "bagging",
+        "boosting",
+        "variance",
+        "bias",
+        "sequential",
+        "trees"
+      ]
+    },
+    {
+      "id": "ml-engineer-18",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "How would you write a query to find the second-highest salary?",
+      "key_points": [
+        "subquery",
+        "order by",
+        "limit",
+        "offset",
+        "dense_rank"
+      ]
+    }
+  ]
+}

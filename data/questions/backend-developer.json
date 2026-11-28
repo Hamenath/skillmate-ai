@@ -1,0 +1,239 @@
+{
+  "role": "backend-developer",
+  "questions": [
+    {
+      "id": "backend-developer-01",
+      "skill": "git",
+      "difficulty": "easy",
+      "question": "Explain the difference between git merge and git rebase.",
+      "key_points": [
+        "history",
+        "merge commit",
+        "linear",
+        "rewrite",
+        "shared branch"
+      ]
+    },
+    {
+      "id": "backend-developer-02",
+      "skill": "sql",
+      "difficulty": "easy",
+      "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+      "key_points": [
+        "matching rows",
+        "null",
+        "all rows",
+        "left table"
+      ]
+    },
+    {
+      "id": "backend-developer-03",
+      "skill": "rest-apis",
+      "difficulty": "easy",
+      "question": "What makes an API RESTful? Explain resources, verbs and status codes.",
+      "key_points": [
+        "resources",
+        "get",
+        "post",
+        "stateless",
+        "status codes",
+        "idempotent"
+      ]
+    },
+    {
+      "id": "backend-developer-04",
+      "skill": "rest-apis",
+      "difficulty": "medium",
+      "question": "Which HTTP methods are idempotent and why does it matter?",
+      "key_points": [
+        "get",
+        "put",
+        "delete",
+        "retries",
+        "post"
+      ]
+    },
+    {
+      "id": "backend-developer-05",
+      "skill": "authentication",
+      "difficulty": "medium",
+      "question": "How do JWT access tokens and refresh tokens work together?",
+      "key_points": [
+        "short-lived",
+        "refresh",
+        "signature",
+        "rotation",
+        "revoke"
+      ]
+    },
+    {
+      "id": "backend-developer-06",
+      "skill": "postgresql",
+      "difficulty": "medium",
+      "question": "What is a database index and when can it hurt performance?",
+      "key_points": [
+        "b-tree",
+        "lookup",
+        "writes",
+        "selectivity",
+        "storage"
+      ]
+    },
+    {
+      "id": "backend-developer-07",
+      "skill": "sql",
+      "difficulty": "medium",
+      "question": "Explain database transactions and ACID properties.",
+      "key_points": [
+        "atomicity",
+        "consistency",
+        "isolation",
+        "durability",
+        "rollback"
+      ]
+    },
+    {
+      "id": "backend-developer-08",
+      "skill": "sql",
+      "difficulty": "hard",
+      "question": "What is the N+1 query problem and how do you fix it?",
+      "key_points": [
+        "orm",
+        "join",
+        "eager loading",
+        "batch",
+        "queries"
+      ]
+    },
+    {
+      "id": "backend-developer-09",
+      "skill": "caching",
+      "difficulty": "medium",
+      "question": "How would you add caching to a read-heavy endpoint? What about invalidation?",
+      "key_points": [
+        "redis",
+        "ttl",
+        "cache-aside",
+        "invalidation",
+        "stale"
+      ]
+    },
+    {
+      "id": "backend-developer-10",
+      "skill": "system-design",
+      "difficulty": "hard",
+      "question": "Design a URL shortener. What are the key components?",
+      "key_points": [
+        "hashing",
+        "database",
+        "cache",
+        "redirect",
+        "scale",
+        "collisions"
+      ]
+    },
+    {
+      "id": "backend-developer-11",
+      "skill": "message-queues",
+      "difficulty": "medium",
+      "question": "When would you use a message queue instead of a synchronous call?",
+      "key_points": [
+        "async",
+        "decouple",
+        "retry",
+        "background",
+        "spikes"
+      ]
+    },
+    {
+      "id": "backend-developer-12",
+      "skill": "object-oriented-programming",
+      "difficulty": "easy",
+      "question": "Explain the four pillars of OOP.",
+      "key_points": [
+        "encapsulation",
+        "inheritance",
+        "polymorphism",
+        "abstraction"
+      ]
+    },
+    {
+      "id": "backend-developer-13",
+      "skill": "data-structures",
+      "difficulty": "medium",
+      "question": "How does a hash map work internally?",
+      "key_points": [
+        "hash function",
+        "buckets",
+        "collisions",
+        "load factor",
+        "o(1)"
+      ]
+    },
+    {
+      "id": "backend-developer-14",
+      "skill": "unit-testing",
+      "difficulty": "easy",
+      "question": "How do you test code that calls an external API?",
+      "key_points": [
+        "mock",
+        "stub",
+        "dependency injection",
+        "fixtures",
+        "integration"
+      ]
+    },
+    {
+      "id": "backend-developer-15",
+      "skill": "docker",
+      "difficulty": "easy",
+      "question": "What is the difference between a Docker image and a container?",
+      "key_points": [
+        "template",
+        "instance",
+        "layers",
+        "running",
+        "immutable"
+      ]
+    },
+    {
+      "id": "backend-developer-16",
+      "skill": "rest-apis",
+      "difficulty": "medium",
+      "question": "How would you implement pagination for a large list endpoint?",
+      "key_points": [
+        "limit",
+        "offset",
+        "cursor",
+        "total",
+        "consistency"
+      ]
+    },
+    {
+      "id": "backend-developer-17",
+      "skill": "authentication",
+      "difficulty": "medium",
+      "question": "How should passwords be stored?",
+      "key_points": [
+        "hash",
+        "bcrypt",
+        "salt",
+        "never plain",
+        "slow"
+      ]
+    },
+    {
+      "id": "backend-developer-18",
+      "skill": "linux",
+      "difficulty": "easy",
+      "question": "How would you find which process is using port 8000 on Linux?",
+      "key_points": [
+        "lsof",
+        "ss",
+        "netstat",
+        "pid",
+        "kill"
+      ]
+    }
+  ]
+}

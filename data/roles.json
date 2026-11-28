@@ -1,0 +1,4532 @@
+{
+ "_meta": {
+  "version": 1,
+  "weights": "normalized to sum 100"
+ },
+ "roles": [
+  {
+   "slug": "ml-engineer",
+   "title": "ML Engineer",
+   "description": "Builds, trains, deploys and monitors machine-learning models in production.",
+   "required_skills": {
+    "python": 14.0,
+    "machine-learning": 14.0,
+    "deep-learning": 9.0,
+    "scikit-learn": 8.0,
+    "pytorch": 8.0,
+    "pandas": 6.0,
+    "numpy": 5.0,
+    "statistics": 6.0,
+    "linear-algebra": 4.0,
+    "sql": 5.0,
+    "mlops": 6.0,
+    "model-deployment": 5.0,
+    "docker": 4.0,
+    "git": 3.0,
+    "data-structures": 3.0
+   },
+   "prerequisites": {
+    "machine-learning": [
+     "python",
+     "statistics"
+    ],
+    "deep-learning": [
+     "machine-learning",
+     "linear-algebra"
+    ],
+    "scikit-learn": [
+     "python",
+     "machine-learning"
+    ],
+    "pytorch": [
+     "python",
+     "deep-learning"
+    ],
+    "pandas": [
+     "python"
+    ],
+    "numpy": [
+     "python"
+    ],
+    "mlops": [
+     "machine-learning",
+     "docker"
+    ],
+    "model-deployment": [
+     "machine-learning",
+     "docker"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "machine-learning": [
+     {
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Intro to Machine Learning",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Machine Learning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Machine+Learning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Machine Learning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Machine+Learning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "deep-learning": [
+     {
+      "title": "fast.ai Practical Deep Learning",
+      "url": "https://course.fast.ai/",
+      "type": "curated"
+     },
+     {
+      "title": "Dive into Deep Learning",
+      "url": "https://d2l.ai/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Deep Learning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Deep+Learning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Deep Learning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Deep+Learning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "scikit-learn": [
+     {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "type": "curated"
+     },
+     {
+      "title": "scikit-learn Tutorials",
+      "url": "https://scikit-learn.org/stable/tutorial/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: scikit-learn",
+      "url": "https://www.freecodecamp.org/news/search/?query=scikit-learn",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: scikit-learn tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=scikit-learn+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "pytorch": [
+     {
+      "title": "PyTorch Tutorials",
+      "url": "https://pytorch.org/tutorials/",
+      "type": "curated"
+     },
+     {
+      "title": "Zero to Mastery Learn PyTorch",
+      "url": "https://www.learnpytorch.io/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: PyTorch",
+      "url": "https://www.freecodecamp.org/news/search/?query=PyTorch",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: PyTorch tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=PyTorch+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "pandas": [
+     {
+      "title": "pandas Getting Started",
+      "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Pandas",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Pandas",
+      "url": "https://www.freecodecamp.org/news/search/?query=Pandas",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Pandas tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Pandas+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "numpy": [
+     {
+      "title": "NumPy: the absolute basics for beginners",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: NumPy",
+      "url": "https://www.freecodecamp.org/news/search/?query=NumPy",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: NumPy tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=NumPy+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "statistics": [
+     {
+      "title": "Khan Academy Statistics and Probability",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "OpenIntro Statistics (free book)",
+      "url": "https://www.openintro.org/book/os/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Statistics",
+      "url": "https://www.freecodecamp.org/news/search/?query=Statistics",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Statistics tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Statistics+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "linear-algebra": [
+     {
+      "title": "Khan Academy Linear Algebra",
+      "url": "https://www.khanacademy.org/math/linear-algebra",
+      "type": "curated"
+     },
+     {
+      "title": "3Blue1Brown Essence of Linear Algebra",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linear Algebra",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linear+Algebra",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linear Algebra tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linear+Algebra+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "mlops": [
+     {
+      "title": "Made With ML",
+      "url": "https://madewithml.com/",
+      "type": "curated"
+     },
+     {
+      "title": "DataTalksClub MLOps Zoomcamp",
+      "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: MLOps",
+      "url": "https://www.freecodecamp.org/news/search/?query=MLOps",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: MLOps tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=MLOps+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "model-deployment": [
+     {
+      "title": "Made With ML",
+      "url": "https://madewithml.com/",
+      "type": "curated"
+     },
+     {
+      "title": "FastAPI Deployment docs",
+      "url": "https://fastapi.tiangolo.com/deployment/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Model Deployment",
+      "url": "https://www.freecodecamp.org/news/search/?query=Model+Deployment",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Model Deployment tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Model+Deployment+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-structures": [
+     {
+      "title": "CP-Algorithms",
+      "url": "https://cp-algorithms.com/",
+      "type": "curated"
+     },
+     {
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Structures",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Structures",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Structures tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Structures+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Train and deploy a house-price regressor behind a FastAPI endpoint with Docker",
+    "Image classifier with transfer learning (PyTorch) plus an MLflow-tracked experiment log",
+    "Churn prediction pipeline: feature engineering, cross-validation, model card and drift report"
+   ]
+  },
+  {
+   "slug": "data-analyst",
+   "title": "Data Analyst",
+   "description": "Turns raw business data into dashboards, reports and decisions.",
+   "required_skills": {
+    "sql": 16.37,
+    "microsoft-excel": 12.73,
+    "python": 8.18,
+    "pandas": 7.27,
+    "statistics": 8.18,
+    "data-visualization": 8.18,
+    "power-bi": 7.27,
+    "tableau": 5.45,
+    "data-cleaning": 7.27,
+    "exploratory-data-analysis": 5.45,
+    "hypothesis-testing": 4.55,
+    "communication": 4.55,
+    "data-storytelling": 4.55
+   },
+   "prerequisites": {
+    "pandas": [
+     "python"
+    ],
+    "power-bi": [
+     "microsoft-excel"
+    ],
+    "tableau": [
+     "microsoft-excel"
+    ],
+    "data-cleaning": [
+     "pandas"
+    ],
+    "exploratory-data-analysis": [
+     "pandas"
+    ],
+    "hypothesis-testing": [
+     "statistics"
+    ],
+    "data-storytelling": [
+     "data-visualization"
+    ]
+   },
+   "resources": {
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "microsoft-excel": [
+     {
+      "title": "Microsoft Excel help & learning",
+      "url": "https://support.microsoft.com/en-us/excel",
+      "type": "curated"
+     },
+     {
+      "title": "Exceljet",
+      "url": "https://exceljet.net/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Microsoft Excel",
+      "url": "https://www.freecodecamp.org/news/search/?query=Microsoft+Excel",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Microsoft Excel tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Microsoft+Excel+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "pandas": [
+     {
+      "title": "pandas Getting Started",
+      "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Pandas",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Pandas",
+      "url": "https://www.freecodecamp.org/news/search/?query=Pandas",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Pandas tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Pandas+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "statistics": [
+     {
+      "title": "Khan Academy Statistics and Probability",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "OpenIntro Statistics (free book)",
+      "url": "https://www.openintro.org/book/os/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Statistics",
+      "url": "https://www.freecodecamp.org/news/search/?query=Statistics",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Statistics tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Statistics+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-visualization": [
+     {
+      "title": "Kaggle Learn: Data Visualization",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "type": "curated"
+     },
+     {
+      "title": "Fundamentals of Data Visualization (free book)",
+      "url": "https://clauswilke.com/dataviz/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Visualization",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Visualization",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Visualization tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "power-bi": [
+     {
+      "title": "Microsoft Learn: Power BI",
+      "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Power BI",
+      "url": "https://www.freecodecamp.org/news/search/?query=Power+BI",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Power BI tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Power+BI+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "tableau": [
+     {
+      "title": "Tableau free training videos",
+      "url": "https://www.tableau.com/learn/training",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Tableau",
+      "url": "https://www.freecodecamp.org/news/search/?query=Tableau",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Tableau tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Tableau+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-cleaning": [
+     {
+      "title": "Kaggle Learn: Data Cleaning",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Cleaning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Cleaning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Cleaning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Cleaning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "exploratory-data-analysis": [
+     {
+      "title": "freeCodeCamp articles: Exploratory Data Analysis",
+      "url": "https://www.freecodecamp.org/news/search/?query=Exploratory+Data+Analysis",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Exploratory Data Analysis tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Exploratory+Data+Analysis+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Exploratory Data Analysis",
+      "url": "https://www.classcentral.com/search?q=Exploratory+Data+Analysis&free=true",
+      "type": "search"
+     }
+    ],
+    "hypothesis-testing": [
+     {
+      "title": "Khan Academy Significance tests",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Hypothesis Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Hypothesis+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Hypothesis Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Hypothesis+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "communication": [
+     {
+      "title": "freeCodeCamp articles: Communication",
+      "url": "https://www.freecodecamp.org/news/search/?query=Communication",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Communication tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Communication+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Communication",
+      "url": "https://www.classcentral.com/search?q=Communication&free=true",
+      "type": "search"
+     }
+    ],
+    "data-storytelling": [
+     {
+      "title": "freeCodeCamp articles: Data Storytelling",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Storytelling",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Storytelling tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Storytelling+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Data Storytelling",
+      "url": "https://www.classcentral.com/search?q=Data+Storytelling&free=true",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Sales dashboard in Power BI from a public retail dataset with 5 KPIs",
+    "SQL case study: answer 10 business questions on an e-commerce schema and write up findings",
+    "A/B test analysis notebook with a one-page recommendation memo"
+   ]
+  },
+  {
+   "slug": "data-scientist",
+   "title": "Data Scientist",
+   "description": "Uses statistics and machine learning to answer business questions and build predictive models.",
+   "required_skills": {
+    "python": 12.49,
+    "statistics": 11.54,
+    "machine-learning": 11.54,
+    "pandas": 7.69,
+    "numpy": 4.81,
+    "sql": 8.65,
+    "scikit-learn": 7.69,
+    "exploratory-data-analysis": 6.73,
+    "feature-engineering": 5.77,
+    "data-visualization": 5.77,
+    "hypothesis-testing": 5.77,
+    "probability": 3.85,
+    "deep-learning": 3.85,
+    "communication": 3.85
+   },
+   "prerequisites": {
+    "machine-learning": [
+     "python",
+     "statistics"
+    ],
+    "pandas": [
+     "python"
+    ],
+    "numpy": [
+     "python"
+    ],
+    "scikit-learn": [
+     "python",
+     "machine-learning"
+    ],
+    "exploratory-data-analysis": [
+     "pandas"
+    ],
+    "feature-engineering": [
+     "pandas"
+    ],
+    "hypothesis-testing": [
+     "statistics"
+    ],
+    "deep-learning": [
+     "machine-learning"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "statistics": [
+     {
+      "title": "Khan Academy Statistics and Probability",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "OpenIntro Statistics (free book)",
+      "url": "https://www.openintro.org/book/os/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Statistics",
+      "url": "https://www.freecodecamp.org/news/search/?query=Statistics",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Statistics tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Statistics+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "machine-learning": [
+     {
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Intro to Machine Learning",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Machine Learning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Machine+Learning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Machine Learning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Machine+Learning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "pandas": [
+     {
+      "title": "pandas Getting Started",
+      "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Pandas",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Pandas",
+      "url": "https://www.freecodecamp.org/news/search/?query=Pandas",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Pandas tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Pandas+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "numpy": [
+     {
+      "title": "NumPy: the absolute basics for beginners",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: NumPy",
+      "url": "https://www.freecodecamp.org/news/search/?query=NumPy",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: NumPy tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=NumPy+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "scikit-learn": [
+     {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "type": "curated"
+     },
+     {
+      "title": "scikit-learn Tutorials",
+      "url": "https://scikit-learn.org/stable/tutorial/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: scikit-learn",
+      "url": "https://www.freecodecamp.org/news/search/?query=scikit-learn",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: scikit-learn tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=scikit-learn+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "exploratory-data-analysis": [
+     {
+      "title": "freeCodeCamp articles: Exploratory Data Analysis",
+      "url": "https://www.freecodecamp.org/news/search/?query=Exploratory+Data+Analysis",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Exploratory Data Analysis tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Exploratory+Data+Analysis+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Exploratory Data Analysis",
+      "url": "https://www.classcentral.com/search?q=Exploratory+Data+Analysis&free=true",
+      "type": "search"
+     }
+    ],
+    "feature-engineering": [
+     {
+      "title": "Kaggle Learn: Feature Engineering",
+      "url": "https://www.kaggle.com/learn/feature-engineering",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Feature Engineering",
+      "url": "https://www.freecodecamp.org/news/search/?query=Feature+Engineering",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Feature Engineering tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Feature+Engineering+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-visualization": [
+     {
+      "title": "Kaggle Learn: Data Visualization",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "type": "curated"
+     },
+     {
+      "title": "Fundamentals of Data Visualization (free book)",
+      "url": "https://clauswilke.com/dataviz/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Visualization",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Visualization",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Visualization tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "hypothesis-testing": [
+     {
+      "title": "Khan Academy Significance tests",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Hypothesis Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Hypothesis+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Hypothesis Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Hypothesis+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "probability": [
+     {
+      "title": "Khan Academy Statistics and Probability",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard Stat 110",
+      "url": "https://projects.iq.harvard.edu/stat110",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Probability",
+      "url": "https://www.freecodecamp.org/news/search/?query=Probability",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Probability tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Probability+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "deep-learning": [
+     {
+      "title": "fast.ai Practical Deep Learning",
+      "url": "https://course.fast.ai/",
+      "type": "curated"
+     },
+     {
+      "title": "Dive into Deep Learning",
+      "url": "https://d2l.ai/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Deep Learning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Deep+Learning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Deep Learning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Deep+Learning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "communication": [
+     {
+      "title": "freeCodeCamp articles: Communication",
+      "url": "https://www.freecodecamp.org/news/search/?query=Communication",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Communication tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Communication+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Communication",
+      "url": "https://www.classcentral.com/search?q=Communication&free=true",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "End-to-end Kaggle-style project: EDA, feature engineering, model comparison, written report",
+    "Customer segmentation with clustering and a stakeholder-ready slide deck",
+    "Time-series sales forecast with baseline vs. model comparison"
+   ]
+  },
+  {
+   "slug": "backend-developer",
+   "title": "Backend Developer",
+   "description": "Designs and builds APIs, services and data stores that power applications.",
+   "required_skills": {
+    "python": 10.0,
+    "java": 6.0,
+    "sql": 10.0,
+    "postgresql": 8.0,
+    "rest-apis": 12.0,
+    "git": 6.0,
+    "data-structures": 7.0,
+    "object-oriented-programming": 6.0,
+    "docker": 6.0,
+    "unit-testing": 6.0,
+    "authentication": 5.0,
+    "system-design": 6.0,
+    "caching": 4.0,
+    "linux": 4.0,
+    "message-queues": 4.0
+   },
+   "prerequisites": {
+    "postgresql": [
+     "sql"
+    ],
+    "docker": [
+     "linux"
+    ],
+    "authentication": [
+     "rest-apis"
+    ],
+    "system-design": [
+     "rest-apis"
+    ],
+    "caching": [
+     "rest-apis"
+    ],
+    "message-queues": [
+     "rest-apis"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "java": [
+     {
+      "title": "dev.java Learn",
+      "url": "https://dev.java/learn/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Java",
+      "url": "https://www.freecodecamp.org/news/search/?query=Java",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Java tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Java+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "postgresql": [
+     {
+      "title": "PostgreSQL Tutorial (official)",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: PostgreSQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=PostgreSQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: PostgreSQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=PostgreSQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-structures": [
+     {
+      "title": "CP-Algorithms",
+      "url": "https://cp-algorithms.com/",
+      "type": "curated"
+     },
+     {
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Structures",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Structures",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Structures tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Structures+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "object-oriented-programming": [
+     {
+      "title": "Refactoring.Guru design patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Object-Oriented Programming",
+      "url": "https://www.freecodecamp.org/news/search/?query=Object-Oriented+Programming",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Object-Oriented Programming tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Object-Oriented+Programming+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "unit-testing": [
+     {
+      "title": "pytest Getting Started",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "Jest Getting Started",
+      "url": "https://jestjs.io/docs/getting-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Unit Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Unit+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Unit Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Unit+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "authentication": [
+     {
+      "title": "OWASP Authentication Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Authentication",
+      "url": "https://www.freecodecamp.org/news/search/?query=Authentication",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Authentication tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Authentication+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "system-design": [
+     {
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: System Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=System+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: System Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=System+Design+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "caching": [
+     {
+      "title": "Redis learning resources",
+      "url": "https://redis.io/learn",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Caching",
+      "url": "https://www.freecodecamp.org/news/search/?query=Caching",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Caching tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Caching+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "linux": [
+     {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Ubuntu: The Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "message-queues": [
+     {
+      "title": "RabbitMQ tutorials",
+      "url": "https://www.rabbitmq.com/tutorials",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Message Queues",
+      "url": "https://www.freecodecamp.org/news/search/?query=Message+Queues",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Message Queues tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Message+Queues+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "URL shortener API with PostgreSQL, Redis caching, rate limiting and tests",
+    "Task manager REST API with JWT auth, pagination and OpenAPI docs, deployed with Docker",
+    "Background job service: upload CSV, process it in a worker queue, poll for status"
+   ]
+  },
+  {
+   "slug": "frontend-developer",
+   "title": "Frontend Developer",
+   "description": "Builds fast, accessible and responsive user interfaces for the web.",
+   "required_skills": {
+    "html": 8.0,
+    "css": 9.0,
+    "javascript": 15.0,
+    "typescript": 10.0,
+    "react": 15.0,
+    "responsive-design": 7.0,
+    "git": 5.0,
+    "rest-apis": 6.0,
+    "web-accessibility": 6.0,
+    "tailwind-css": 4.0,
+    "unit-testing": 5.0,
+    "web-performance": 5.0,
+    "redux": 5.0
+   },
+   "prerequisites": {
+    "typescript": [
+     "javascript"
+    ],
+    "react": [
+     "javascript",
+     "html",
+     "css"
+    ],
+    "responsive-design": [
+     "css"
+    ],
+    "web-accessibility": [
+     "html"
+    ],
+    "tailwind-css": [
+     "css"
+    ],
+    "web-performance": [
+     "javascript"
+    ],
+    "redux": [
+     "react"
+    ]
+   },
+   "resources": {
+    "html": [
+     {
+      "title": "MDN Learn HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: HTML",
+      "url": "https://www.freecodecamp.org/news/search/?query=HTML",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: HTML tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=HTML+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "css": [
+     {
+      "title": "MDN Learn CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+      "type": "curated"
+     },
+     {
+      "title": "web.dev Learn CSS",
+      "url": "https://web.dev/learn/css",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: CSS",
+      "url": "https://www.freecodecamp.org/news/search/?query=CSS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: CSS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=CSS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "javascript": [
+     {
+      "title": "MDN JavaScript learning area",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+      "type": "curated"
+     },
+     {
+      "title": "The Modern JavaScript Tutorial",
+      "url": "https://javascript.info/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: JavaScript",
+      "url": "https://www.freecodecamp.org/news/search/?query=JavaScript",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: JavaScript tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=JavaScript+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "typescript": [
+     {
+      "title": "TypeScript Handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: TypeScript",
+      "url": "https://www.freecodecamp.org/news/search/?query=TypeScript",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: TypeScript tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=TypeScript+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "react": [
+     {
+      "title": "React docs: Learn React",
+      "url": "https://react.dev/learn",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: React",
+      "url": "https://www.freecodecamp.org/news/search/?query=React",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: React tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=React+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "responsive-design": [
+     {
+      "title": "web.dev Learn Responsive Design",
+      "url": "https://web.dev/learn/design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Responsive Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=Responsive+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Responsive Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Responsive+Design+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "web-accessibility": [
+     {
+      "title": "web.dev Learn Accessibility",
+      "url": "https://web.dev/learn/accessibility",
+      "type": "curated"
+     },
+     {
+      "title": "W3C WAI Fundamentals",
+      "url": "https://www.w3.org/WAI/fundamentals/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Web Accessibility",
+      "url": "https://www.freecodecamp.org/news/search/?query=Web+Accessibility",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Web Accessibility tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Web+Accessibility+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "tailwind-css": [
+     {
+      "title": "Tailwind CSS docs",
+      "url": "https://tailwindcss.com/docs",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Tailwind CSS",
+      "url": "https://www.freecodecamp.org/news/search/?query=Tailwind+CSS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Tailwind CSS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Tailwind+CSS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "unit-testing": [
+     {
+      "title": "pytest Getting Started",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "Jest Getting Started",
+      "url": "https://jestjs.io/docs/getting-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Unit Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Unit+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Unit Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Unit+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "web-performance": [
+     {
+      "title": "web.dev Learn Performance",
+      "url": "https://web.dev/learn/performance",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Web Performance",
+      "url": "https://www.freecodecamp.org/news/search/?query=Web+Performance",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Web Performance tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Web+Performance+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "redux": [
+     {
+      "title": "Redux Essentials tutorial",
+      "url": "https://redux.js.org/tutorial/essentials/part-1-overview-concepts",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Redux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Redux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Redux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Redux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Responsive portfolio site scoring 90+ on Lighthouse accessibility and performance",
+    "Movie search app in React + TypeScript consuming a public API with loading/error states",
+    "Kanban board with drag-and-drop, local persistence and component tests"
+   ]
+  },
+  {
+   "slug": "full-stack-developer",
+   "title": "Full-Stack Developer",
+   "description": "Delivers features end-to-end, from database and API to the browser.",
+   "required_skills": {
+    "javascript": 11.0,
+    "typescript": 7.0,
+    "react": 11.0,
+    "node-js": 9.0,
+    "html": 4.0,
+    "css": 5.0,
+    "sql": 7.0,
+    "postgresql": 6.0,
+    "rest-apis": 9.0,
+    "git": 6.0,
+    "docker": 5.0,
+    "authentication": 5.0,
+    "unit-testing": 5.0,
+    "mongodb": 4.0,
+    "system-design": 4.0,
+    "ci-cd": 2.0
+   },
+   "prerequisites": {
+    "typescript": [
+     "javascript"
+    ],
+    "react": [
+     "javascript",
+     "html",
+     "css"
+    ],
+    "node-js": [
+     "javascript"
+    ],
+    "postgresql": [
+     "sql"
+    ],
+    "authentication": [
+     "rest-apis"
+    ],
+    "system-design": [
+     "rest-apis"
+    ],
+    "ci-cd": [
+     "git"
+    ]
+   },
+   "resources": {
+    "javascript": [
+     {
+      "title": "MDN JavaScript learning area",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+      "type": "curated"
+     },
+     {
+      "title": "The Modern JavaScript Tutorial",
+      "url": "https://javascript.info/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: JavaScript",
+      "url": "https://www.freecodecamp.org/news/search/?query=JavaScript",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: JavaScript tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=JavaScript+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "typescript": [
+     {
+      "title": "TypeScript Handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: TypeScript",
+      "url": "https://www.freecodecamp.org/news/search/?query=TypeScript",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: TypeScript tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=TypeScript+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "react": [
+     {
+      "title": "React docs: Learn React",
+      "url": "https://react.dev/learn",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: React",
+      "url": "https://www.freecodecamp.org/news/search/?query=React",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: React tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=React+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "node-js": [
+     {
+      "title": "Node.js Learn",
+      "url": "https://nodejs.org/en/learn",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Node.js",
+      "url": "https://www.freecodecamp.org/news/search/?query=Node.js",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Node.js tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Node.js+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "html": [
+     {
+      "title": "MDN Learn HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: HTML",
+      "url": "https://www.freecodecamp.org/news/search/?query=HTML",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: HTML tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=HTML+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "css": [
+     {
+      "title": "MDN Learn CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+      "type": "curated"
+     },
+     {
+      "title": "web.dev Learn CSS",
+      "url": "https://web.dev/learn/css",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: CSS",
+      "url": "https://www.freecodecamp.org/news/search/?query=CSS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: CSS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=CSS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "postgresql": [
+     {
+      "title": "PostgreSQL Tutorial (official)",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: PostgreSQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=PostgreSQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: PostgreSQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=PostgreSQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "authentication": [
+     {
+      "title": "OWASP Authentication Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Authentication",
+      "url": "https://www.freecodecamp.org/news/search/?query=Authentication",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Authentication tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Authentication+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "unit-testing": [
+     {
+      "title": "pytest Getting Started",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "Jest Getting Started",
+      "url": "https://jestjs.io/docs/getting-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Unit Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Unit+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Unit Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Unit+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "mongodb": [
+     {
+      "title": "MongoDB University",
+      "url": "https://learn.mongodb.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: MongoDB",
+      "url": "https://www.freecodecamp.org/news/search/?query=MongoDB",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: MongoDB tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=MongoDB+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "system-design": [
+     {
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: System Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=System+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: System Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=System+Design+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "ci-cd": [
+     {
+      "title": "GitHub Actions documentation",
+      "url": "https://docs.github.com/en/actions",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: CI/CD",
+      "url": "https://www.freecodecamp.org/news/search/?query=CI%2FCD",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: CI/CD tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=CI%2FCD+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Full-stack expense tracker: React frontend, Node/Express API, PostgreSQL, JWT auth",
+    "Real-time chat app with WebSockets and message history",
+    "Job board clone with search, filters, pagination and deployment on a free tier"
+   ]
+  },
+  {
+   "slug": "devops-engineer",
+   "title": "DevOps Engineer",
+   "description": "Automates build, deploy and operations; keeps systems reliable and observable.",
+   "required_skills": {
+    "linux": 12.0,
+    "bash": 8.0,
+    "git": 6.0,
+    "docker": 12.0,
+    "kubernetes": 11.0,
+    "ci-cd": 11.0,
+    "aws": 9.0,
+    "terraform": 9.0,
+    "networking": 7.0,
+    "monitoring-logging": 7.0,
+    "python": 4.0,
+    "ansible": 4.0
+   },
+   "prerequisites": {
+    "bash": [
+     "linux"
+    ],
+    "docker": [
+     "linux"
+    ],
+    "kubernetes": [
+     "docker",
+     "linux"
+    ],
+    "ci-cd": [
+     "git"
+    ],
+    "terraform": [
+     "aws"
+    ],
+    "monitoring-logging": [
+     "linux"
+    ],
+    "ansible": [
+     "linux"
+    ]
+   },
+   "resources": {
+    "linux": [
+     {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Ubuntu: The Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "bash": [
+     {
+      "title": "LinuxCommand.org",
+      "url": "https://linuxcommand.org/",
+      "type": "curated"
+     },
+     {
+      "title": "GNU Bash Reference Manual",
+      "url": "https://www.gnu.org/software/bash/manual/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Bash",
+      "url": "https://www.freecodecamp.org/news/search/?query=Bash",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Bash tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Bash+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "kubernetes": [
+     {
+      "title": "Kubernetes Basics tutorial",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Kubernetes",
+      "url": "https://www.freecodecamp.org/news/search/?query=Kubernetes",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Kubernetes tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Kubernetes+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "ci-cd": [
+     {
+      "title": "GitHub Actions documentation",
+      "url": "https://docs.github.com/en/actions",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: CI/CD",
+      "url": "https://www.freecodecamp.org/news/search/?query=CI%2FCD",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: CI/CD tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=CI%2FCD+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "aws": [
+     {
+      "title": "AWS Skill Builder / free digital training",
+      "url": "https://aws.amazon.com/training/digital/",
+      "type": "curated"
+     },
+     {
+      "title": "AWS Documentation",
+      "url": "https://docs.aws.amazon.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "terraform": [
+     {
+      "title": "HashiCorp Terraform tutorials",
+      "url": "https://developer.hashicorp.com/terraform/tutorials",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Terraform",
+      "url": "https://www.freecodecamp.org/news/search/?query=Terraform",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Terraform tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Terraform+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "networking": [
+     {
+      "title": "Cloudflare Learning Center",
+      "url": "https://www.cloudflare.com/learning/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Networking",
+      "url": "https://www.freecodecamp.org/news/search/?query=Networking",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Networking tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Networking+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "monitoring-logging": [
+     {
+      "title": "Prometheus overview",
+      "url": "https://prometheus.io/docs/introduction/overview/",
+      "type": "curated"
+     },
+     {
+      "title": "Grafana tutorials",
+      "url": "https://grafana.com/tutorials/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Monitoring & Logging",
+      "url": "https://www.freecodecamp.org/news/search/?query=Monitoring+%26+Logging",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Monitoring & Logging tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Monitoring+%26+Logging+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "ansible": [
+     {
+      "title": "Ansible getting started",
+      "url": "https://docs.ansible.com/ansible/latest/getting_started/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Ansible",
+      "url": "https://www.freecodecamp.org/news/search/?query=Ansible",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Ansible tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Ansible+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "CI/CD pipeline with GitHub Actions that builds, tests and deploys a containerised app",
+    "Provision a VPC, EC2 and RDS with Terraform; destroy and recreate from scratch",
+    "Kubernetes deployment with Helm, health probes, HPA and a Grafana dashboard"
+   ]
+  },
+  {
+   "slug": "qa-engineer",
+   "title": "QA Engineer",
+   "description": "Plans and automates testing so software ships with confidence.",
+   "required_skills": {
+    "manual-testing": 10.0,
+    "test-case-design": 10.0,
+    "software-testing-life-cycle": 8.0,
+    "test-automation": 12.0,
+    "selenium": 9.0,
+    "api-testing": 9.0,
+    "sql": 6.0,
+    "java": 6.0,
+    "python": 6.0,
+    "bug-tracking": 6.0,
+    "git": 4.0,
+    "performance-testing": 5.0,
+    "ci-cd": 4.0,
+    "attention-to-detail": 5.0
+   },
+   "prerequisites": {
+    "test-case-design": [
+     "manual-testing"
+    ],
+    "test-automation": [
+     "manual-testing"
+    ],
+    "selenium": [
+     "test-case-design"
+    ],
+    "performance-testing": [
+     "test-automation"
+    ],
+    "ci-cd": [
+     "git"
+    ]
+   },
+   "resources": {
+    "manual-testing": [
+     {
+      "title": "freeCodeCamp articles: Manual Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Manual+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Manual Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Manual+Testing+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Manual Testing",
+      "url": "https://www.classcentral.com/search?q=Manual+Testing&free=true",
+      "type": "search"
+     }
+    ],
+    "test-case-design": [
+     {
+      "title": "freeCodeCamp articles: Test Case Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=Test+Case+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Test Case Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Test+Case+Design+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Test Case Design",
+      "url": "https://www.classcentral.com/search?q=Test+Case+Design&free=true",
+      "type": "search"
+     }
+    ],
+    "software-testing-life-cycle": [
+     {
+      "title": "freeCodeCamp articles: Software Testing Life Cycle",
+      "url": "https://www.freecodecamp.org/news/search/?query=Software+Testing+Life+Cycle",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Software Testing Life Cycle tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Software+Testing+Life+Cycle+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Software Testing Life Cycle",
+      "url": "https://www.classcentral.com/search?q=Software+Testing+Life+Cycle&free=true",
+      "type": "search"
+     }
+    ],
+    "test-automation": [
+     {
+      "title": "Playwright docs",
+      "url": "https://playwright.dev/docs/intro",
+      "type": "curated"
+     },
+     {
+      "title": "Selenium documentation",
+      "url": "https://www.selenium.dev/documentation/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Test Automation",
+      "url": "https://www.freecodecamp.org/news/search/?query=Test+Automation",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Test Automation tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Test+Automation+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "selenium": [
+     {
+      "title": "Selenium documentation",
+      "url": "https://www.selenium.dev/documentation/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Selenium",
+      "url": "https://www.freecodecamp.org/news/search/?query=Selenium",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Selenium tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Selenium+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "api-testing": [
+     {
+      "title": "Postman Learning Center",
+      "url": "https://learning.postman.com/docs/introduction/overview/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: API Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=API+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: API Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=API+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "java": [
+     {
+      "title": "dev.java Learn",
+      "url": "https://dev.java/learn/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Java",
+      "url": "https://www.freecodecamp.org/news/search/?query=Java",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Java tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Java+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "bug-tracking": [
+     {
+      "title": "Atlassian Jira guides",
+      "url": "https://www.atlassian.com/software/jira/guides",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Bug Tracking",
+      "url": "https://www.freecodecamp.org/news/search/?query=Bug+Tracking",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Bug Tracking tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Bug+Tracking+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "performance-testing": [
+     {
+      "title": "Grafana k6 documentation",
+      "url": "https://grafana.com/docs/k6/latest/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Performance Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Performance+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Performance Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Performance+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "ci-cd": [
+     {
+      "title": "GitHub Actions documentation",
+      "url": "https://docs.github.com/en/actions",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: CI/CD",
+      "url": "https://www.freecodecamp.org/news/search/?query=CI%2FCD",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: CI/CD tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=CI%2FCD+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "attention-to-detail": [
+     {
+      "title": "freeCodeCamp articles: Attention to Detail",
+      "url": "https://www.freecodecamp.org/news/search/?query=Attention+to+Detail",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Attention to Detail tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Attention+to+Detail+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Attention to Detail",
+      "url": "https://www.classcentral.com/search?q=Attention+to+Detail&free=true",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Selenium + page-object test suite for a demo e-commerce site, run in CI",
+    "Postman/pytest API test collection with positive, negative and boundary cases",
+    "Test plan and 30 test cases for a login + checkout flow with a defect report"
+   ]
+  },
+  {
+   "slug": "python-developer",
+   "title": "Python Developer",
+   "description": "Writes clean, tested Python for web services, automation and data tooling.",
+   "required_skills": {
+    "python": 20.0,
+    "object-oriented-programming": 8.0,
+    "data-structures": 8.0,
+    "algorithms": 5.0,
+    "git": 6.0,
+    "sql": 7.0,
+    "fastapi": 7.0,
+    "django": 6.0,
+    "rest-apis": 8.0,
+    "pytest": 7.0,
+    "concurrency": 4.0,
+    "linux": 4.0,
+    "docker": 4.0,
+    "clean-code": 6.0
+   },
+   "prerequisites": {
+    "fastapi": [
+     "python",
+     "rest-apis"
+    ],
+    "django": [
+     "python"
+    ],
+    "pytest": [
+     "python"
+    ],
+    "concurrency": [
+     "python"
+    ],
+    "docker": [
+     "linux"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "object-oriented-programming": [
+     {
+      "title": "Refactoring.Guru design patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Object-Oriented Programming",
+      "url": "https://www.freecodecamp.org/news/search/?query=Object-Oriented+Programming",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Object-Oriented Programming tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Object-Oriented+Programming+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-structures": [
+     {
+      "title": "CP-Algorithms",
+      "url": "https://cp-algorithms.com/",
+      "type": "curated"
+     },
+     {
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Structures",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Structures",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Structures tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Structures+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "algorithms": [
+     {
+      "title": "CP-Algorithms",
+      "url": "https://cp-algorithms.com/",
+      "type": "curated"
+     },
+     {
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Algorithms",
+      "url": "https://www.freecodecamp.org/news/search/?query=Algorithms",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Algorithms tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Algorithms+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "fastapi": [
+     {
+      "title": "FastAPI Tutorial",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: FastAPI",
+      "url": "https://www.freecodecamp.org/news/search/?query=FastAPI",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: FastAPI tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=FastAPI+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "django": [
+     {
+      "title": "Django official tutorial",
+      "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Django",
+      "url": "https://www.freecodecamp.org/news/search/?query=Django",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Django tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Django+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "pytest": [
+     {
+      "title": "pytest Getting Started",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: pytest",
+      "url": "https://www.freecodecamp.org/news/search/?query=pytest",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: pytest tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=pytest+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "concurrency": [
+     {
+      "title": "Python asyncio docs",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Concurrency",
+      "url": "https://www.freecodecamp.org/news/search/?query=Concurrency",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Concurrency tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Concurrency+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "linux": [
+     {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Ubuntu: The Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "clean-code": [
+     {
+      "title": "Refactoring.Guru refactoring",
+      "url": "https://refactoring.guru/refactoring",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Clean Code",
+      "url": "https://www.freecodecamp.org/news/search/?query=Clean+Code",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Clean Code tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Clean+Code+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "CLI tool with argparse/typer, packaging, and 90% test coverage",
+    "FastAPI service with SQLAlchemy, Alembic migrations and async endpoints",
+    "Web scraper + scheduler that stores results in SQLite and emails a daily digest"
+   ]
+  },
+  {
+   "slug": "cloud-engineer",
+   "title": "Cloud Engineer",
+   "description": "Designs, builds and secures infrastructure on public cloud platforms.",
+   "required_skills": {
+    "aws": 13.76,
+    "microsoft-azure": 5.88,
+    "google-cloud": 4.9,
+    "linux": 8.82,
+    "networking": 8.82,
+    "aws-iam": 6.86,
+    "aws-ec2": 5.88,
+    "aws-s3": 4.9,
+    "terraform": 8.82,
+    "docker": 6.86,
+    "kubernetes": 5.88,
+    "serverless": 4.9,
+    "cloud-security": 5.88,
+    "python": 3.92,
+    "bash": 3.92
+   },
+   "prerequisites": {
+    "aws-iam": [
+     "aws"
+    ],
+    "aws-ec2": [
+     "aws"
+    ],
+    "aws-s3": [
+     "aws"
+    ],
+    "terraform": [
+     "aws"
+    ],
+    "docker": [
+     "linux"
+    ],
+    "kubernetes": [
+     "docker",
+     "linux"
+    ],
+    "serverless": [
+     "aws"
+    ],
+    "cloud-security": [
+     "aws-iam"
+    ],
+    "bash": [
+     "linux"
+    ]
+   },
+   "resources": {
+    "aws": [
+     {
+      "title": "AWS Skill Builder / free digital training",
+      "url": "https://aws.amazon.com/training/digital/",
+      "type": "curated"
+     },
+     {
+      "title": "AWS Documentation",
+      "url": "https://docs.aws.amazon.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "microsoft-azure": [
+     {
+      "title": "Microsoft Learn: Azure",
+      "url": "https://learn.microsoft.com/en-us/training/azure/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Microsoft Azure",
+      "url": "https://www.freecodecamp.org/news/search/?query=Microsoft+Azure",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Microsoft Azure tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Microsoft+Azure+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "google-cloud": [
+     {
+      "title": "Google Cloud training",
+      "url": "https://cloud.google.com/learn/training",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Google Cloud",
+      "url": "https://www.freecodecamp.org/news/search/?query=Google+Cloud",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Google Cloud tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Google+Cloud+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "linux": [
+     {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Ubuntu: The Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "networking": [
+     {
+      "title": "Cloudflare Learning Center",
+      "url": "https://www.cloudflare.com/learning/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Networking",
+      "url": "https://www.freecodecamp.org/news/search/?query=Networking",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Networking tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Networking+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "aws-iam": [
+     {
+      "title": "IAM User Guide",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS IAM",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS+IAM",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS IAM tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+IAM+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "aws-ec2": [
+     {
+      "title": "Amazon EC2 documentation",
+      "url": "https://docs.aws.amazon.com/ec2/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS EC2",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS+EC2",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS EC2 tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+EC2+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "aws-s3": [
+     {
+      "title": "Amazon S3 documentation",
+      "url": "https://docs.aws.amazon.com/s3/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS S3",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS+S3",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS S3 tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+S3+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "terraform": [
+     {
+      "title": "HashiCorp Terraform tutorials",
+      "url": "https://developer.hashicorp.com/terraform/tutorials",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Terraform",
+      "url": "https://www.freecodecamp.org/news/search/?query=Terraform",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Terraform tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Terraform+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "kubernetes": [
+     {
+      "title": "Kubernetes Basics tutorial",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Kubernetes",
+      "url": "https://www.freecodecamp.org/news/search/?query=Kubernetes",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Kubernetes tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Kubernetes+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "serverless": [
+     {
+      "title": "AWS Lambda documentation",
+      "url": "https://docs.aws.amazon.com/lambda/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Serverless",
+      "url": "https://www.freecodecamp.org/news/search/?query=Serverless",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Serverless tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Serverless+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "cloud-security": [
+     {
+      "title": "AWS Well-Architected Security Pillar",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Cloud Security",
+      "url": "https://www.freecodecamp.org/news/search/?query=Cloud+Security",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Cloud Security tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Cloud+Security+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "bash": [
+     {
+      "title": "LinuxCommand.org",
+      "url": "https://linuxcommand.org/",
+      "type": "curated"
+     },
+     {
+      "title": "GNU Bash Reference Manual",
+      "url": "https://www.gnu.org/software/bash/manual/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Bash",
+      "url": "https://www.freecodecamp.org/news/search/?query=Bash",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Bash tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Bash+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Static site on S3 + CloudFront with HTTPS, provisioned by Terraform",
+    "Serverless image-resize pipeline with Lambda triggered by S3 uploads",
+    "Three-tier architecture (ALB, autoscaling EC2, RDS) with least-privilege IAM"
+   ]
+  },
+  {
+   "slug": "ai-engineer",
+   "title": "AI Engineer",
+   "description": "Builds products on top of large language models: RAG, agents, evaluation and deployment.",
+   "required_skills": {
+    "python": 13.0,
+    "large-language-models": 12.0,
+    "prompt-engineering": 9.0,
+    "retrieval-augmented-generation": 10.0,
+    "embeddings": 7.0,
+    "vector-databases": 7.0,
+    "langchain": 5.0,
+    "hugging-face": 5.0,
+    "rest-apis": 6.0,
+    "fastapi": 5.0,
+    "machine-learning": 6.0,
+    "llm-evaluation": 5.0,
+    "ai-agents": 5.0,
+    "docker": 3.0,
+    "git": 2.0
+   },
+   "prerequisites": {
+    "prompt-engineering": [
+     "large-language-models"
+    ],
+    "retrieval-augmented-generation": [
+     "embeddings",
+     "large-language-models"
+    ],
+    "embeddings": [
+     "python"
+    ],
+    "vector-databases": [
+     "embeddings"
+    ],
+    "langchain": [
+     "large-language-models",
+     "python"
+    ],
+    "hugging-face": [
+     "python"
+    ],
+    "fastapi": [
+     "python",
+     "rest-apis"
+    ],
+    "machine-learning": [
+     "python"
+    ],
+    "llm-evaluation": [
+     "large-language-models"
+    ],
+    "ai-agents": [
+     "large-language-models",
+     "prompt-engineering"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "large-language-models": [
+     {
+      "title": "Hugging Face LLM Course",
+      "url": "https://huggingface.co/learn/llm-course",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Large Language Models",
+      "url": "https://www.freecodecamp.org/news/search/?query=Large+Language+Models",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Large Language Models tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Large+Language+Models+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "prompt-engineering": [
+     {
+      "title": "Prompt Engineering Guide",
+      "url": "https://www.promptingguide.ai/",
+      "type": "curated"
+     },
+     {
+      "title": "OpenAI prompt engineering guide",
+      "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Prompt Engineering",
+      "url": "https://www.freecodecamp.org/news/search/?query=Prompt+Engineering",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Prompt Engineering tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Prompt+Engineering+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "retrieval-augmented-generation": [
+     {
+      "title": "LangChain RAG tutorial",
+      "url": "https://python.langchain.com/docs/tutorials/rag/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Retrieval-Augmented Generation",
+      "url": "https://www.freecodecamp.org/news/search/?query=Retrieval-Augmented+Generation",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Retrieval-Augmented Generation tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Retrieval-Augmented+Generation+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "embeddings": [
+     {
+      "title": "Sentence Transformers documentation",
+      "url": "https://www.sbert.net/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Embeddings",
+      "url": "https://www.freecodecamp.org/news/search/?query=Embeddings",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Embeddings tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Embeddings+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "vector-databases": [
+     {
+      "title": "pgvector README",
+      "url": "https://github.com/pgvector/pgvector",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Vector Databases",
+      "url": "https://www.freecodecamp.org/news/search/?query=Vector+Databases",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Vector Databases tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Vector+Databases+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "langchain": [
+     {
+      "title": "LangChain introduction",
+      "url": "https://python.langchain.com/docs/introduction/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: LangChain",
+      "url": "https://www.freecodecamp.org/news/search/?query=LangChain",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: LangChain tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=LangChain+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "hugging-face": [
+     {
+      "title": "Hugging Face Learn",
+      "url": "https://huggingface.co/learn",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Hugging Face",
+      "url": "https://www.freecodecamp.org/news/search/?query=Hugging+Face",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Hugging Face tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Hugging+Face+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "fastapi": [
+     {
+      "title": "FastAPI Tutorial",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: FastAPI",
+      "url": "https://www.freecodecamp.org/news/search/?query=FastAPI",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: FastAPI tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=FastAPI+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "machine-learning": [
+     {
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "type": "curated"
+     },
+     {
+      "title": "Kaggle Learn: Intro to Machine Learning",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Machine Learning",
+      "url": "https://www.freecodecamp.org/news/search/?query=Machine+Learning",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Machine Learning tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Machine+Learning+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "llm-evaluation": [
+     {
+      "title": "freeCodeCamp articles: LLM Evaluation",
+      "url": "https://www.freecodecamp.org/news/search/?query=LLM+Evaluation",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: LLM Evaluation tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=LLM+Evaluation+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: LLM Evaluation",
+      "url": "https://www.classcentral.com/search?q=LLM+Evaluation&free=true",
+      "type": "search"
+     }
+    ],
+    "ai-agents": [
+     {
+      "title": "Hugging Face Agents Course",
+      "url": "https://huggingface.co/learn/agents-course",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AI Agents",
+      "url": "https://www.freecodecamp.org/news/search/?query=AI+Agents",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AI Agents tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AI+Agents+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "RAG chatbot over your college handbook with citations and an evaluation set",
+    "Resume-to-job matcher using embeddings and pgvector",
+    "Tool-using agent that answers questions over a SQL database with guardrails"
+   ]
+  },
+  {
+   "slug": "business-analyst",
+   "title": "Business Analyst",
+   "description": "Bridges business and technology by gathering requirements and analysing data.",
+   "required_skills": {
+    "requirements-gathering": 12.0,
+    "business-analysis": 10.0,
+    "stakeholder-management": 9.0,
+    "sql": 9.0,
+    "microsoft-excel": 10.0,
+    "process-mapping": 7.0,
+    "user-stories": 7.0,
+    "agile": 6.0,
+    "data-visualization": 6.0,
+    "power-bi": 6.0,
+    "communication": 8.0,
+    "documentation": 5.0,
+    "uml": 5.0
+   },
+   "prerequisites": {
+    "user-stories": [
+     "requirements-gathering"
+    ],
+    "power-bi": [
+     "microsoft-excel"
+    ],
+    "uml": [
+     "process-mapping"
+    ]
+   },
+   "resources": {
+    "requirements-gathering": [
+     {
+      "title": "freeCodeCamp articles: Requirements Gathering",
+      "url": "https://www.freecodecamp.org/news/search/?query=Requirements+Gathering",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Requirements Gathering tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Requirements+Gathering+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Requirements Gathering",
+      "url": "https://www.classcentral.com/search?q=Requirements+Gathering&free=true",
+      "type": "search"
+     }
+    ],
+    "business-analysis": [
+     {
+      "title": "freeCodeCamp articles: Business Analysis",
+      "url": "https://www.freecodecamp.org/news/search/?query=Business+Analysis",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Business Analysis tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Business+Analysis+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Business Analysis",
+      "url": "https://www.classcentral.com/search?q=Business+Analysis&free=true",
+      "type": "search"
+     }
+    ],
+    "stakeholder-management": [
+     {
+      "title": "freeCodeCamp articles: Stakeholder Management",
+      "url": "https://www.freecodecamp.org/news/search/?query=Stakeholder+Management",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Stakeholder Management tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Stakeholder+Management+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Stakeholder Management",
+      "url": "https://www.classcentral.com/search?q=Stakeholder+Management&free=true",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "microsoft-excel": [
+     {
+      "title": "Microsoft Excel help & learning",
+      "url": "https://support.microsoft.com/en-us/excel",
+      "type": "curated"
+     },
+     {
+      "title": "Exceljet",
+      "url": "https://exceljet.net/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Microsoft Excel",
+      "url": "https://www.freecodecamp.org/news/search/?query=Microsoft+Excel",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Microsoft Excel tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Microsoft+Excel+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "process-mapping": [
+     {
+      "title": "freeCodeCamp articles: Process Mapping",
+      "url": "https://www.freecodecamp.org/news/search/?query=Process+Mapping",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Process Mapping tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Process+Mapping+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Process Mapping",
+      "url": "https://www.classcentral.com/search?q=Process+Mapping&free=true",
+      "type": "search"
+     }
+    ],
+    "user-stories": [
+     {
+      "title": "Atlassian: User stories",
+      "url": "https://www.atlassian.com/agile/project-management/user-stories",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: User Stories",
+      "url": "https://www.freecodecamp.org/news/search/?query=User+Stories",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: User Stories tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=User+Stories+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "agile": [
+     {
+      "title": "Atlassian Agile Coach",
+      "url": "https://www.atlassian.com/agile",
+      "type": "curated"
+     },
+     {
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Agile",
+      "url": "https://www.freecodecamp.org/news/search/?query=Agile",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Agile tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Agile+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-visualization": [
+     {
+      "title": "Kaggle Learn: Data Visualization",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "type": "curated"
+     },
+     {
+      "title": "Fundamentals of Data Visualization (free book)",
+      "url": "https://clauswilke.com/dataviz/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Data Visualization",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Visualization",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Visualization tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "power-bi": [
+     {
+      "title": "Microsoft Learn: Power BI",
+      "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Power BI",
+      "url": "https://www.freecodecamp.org/news/search/?query=Power+BI",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Power BI tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Power+BI+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "communication": [
+     {
+      "title": "freeCodeCamp articles: Communication",
+      "url": "https://www.freecodecamp.org/news/search/?query=Communication",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Communication tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Communication+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Communication",
+      "url": "https://www.classcentral.com/search?q=Communication&free=true",
+      "type": "search"
+     }
+    ],
+    "documentation": [
+     {
+      "title": "Google Technical Writing courses",
+      "url": "https://developers.google.com/tech-writing",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Documentation",
+      "url": "https://www.freecodecamp.org/news/search/?query=Documentation",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Documentation tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Documentation+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "uml": [
+     {
+      "title": "UML diagrams reference",
+      "url": "https://www.uml-diagrams.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: UML",
+      "url": "https://www.freecodecamp.org/news/search/?query=UML",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: UML tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=UML+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Business requirements document and user stories for a food-delivery feature",
+    "As-is / to-be process maps (BPMN) for a college admission workflow",
+    "Excel + Power BI dashboard analysing a public sales dataset with recommendations"
+   ]
+  },
+  {
+   "slug": "mobile-developer",
+   "title": "Mobile App Developer",
+   "description": "Builds native or cross-platform mobile apps for Android and iOS.",
+   "required_skills": {
+    "kotlin": 10.99,
+    "android": 13.21,
+    "flutter": 9.89,
+    "dart": 6.59,
+    "react-native": 7.69,
+    "javascript": 6.59,
+    "rest-apis": 8.79,
+    "git": 6.59,
+    "firebase": 6.59,
+    "object-oriented-programming": 7.69,
+    "ui-ux-design": 5.49,
+    "sqlite": 5.49,
+    "unit-testing": 4.4
+   },
+   "prerequisites": {
+    "android": [
+     "kotlin"
+    ],
+    "flutter": [
+     "dart"
+    ],
+    "react-native": [
+     "javascript"
+    ]
+   },
+   "resources": {
+    "kotlin": [
+     {
+      "title": "Kotlin docs: Getting started",
+      "url": "https://kotlinlang.org/docs/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Kotlin",
+      "url": "https://www.freecodecamp.org/news/search/?query=Kotlin",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Kotlin tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Kotlin+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "android": [
+     {
+      "title": "Android Basics with Compose",
+      "url": "https://developer.android.com/courses/android-basics-compose/course",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Android",
+      "url": "https://www.freecodecamp.org/news/search/?query=Android",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Android tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Android+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "flutter": [
+     {
+      "title": "Flutter: Get started",
+      "url": "https://docs.flutter.dev/get-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Flutter",
+      "url": "https://www.freecodecamp.org/news/search/?query=Flutter",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Flutter tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Flutter+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "dart": [
+     {
+      "title": "Dart language tour",
+      "url": "https://dart.dev/language",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Dart",
+      "url": "https://www.freecodecamp.org/news/search/?query=Dart",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Dart tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Dart+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "react-native": [
+     {
+      "title": "React Native docs",
+      "url": "https://reactnative.dev/docs/getting-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: React Native",
+      "url": "https://www.freecodecamp.org/news/search/?query=React+Native",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: React Native tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=React+Native+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "javascript": [
+     {
+      "title": "MDN JavaScript learning area",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+      "type": "curated"
+     },
+     {
+      "title": "The Modern JavaScript Tutorial",
+      "url": "https://javascript.info/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: JavaScript",
+      "url": "https://www.freecodecamp.org/news/search/?query=JavaScript",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: JavaScript tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=JavaScript+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "rest-apis": [
+     {
+      "title": "MDN HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "type": "curated"
+     },
+     {
+      "title": "Microsoft REST API design guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: REST APIs",
+      "url": "https://www.freecodecamp.org/news/search/?query=REST+APIs",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: REST APIs tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "firebase": [
+     {
+      "title": "Firebase documentation",
+      "url": "https://firebase.google.com/docs",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Firebase",
+      "url": "https://www.freecodecamp.org/news/search/?query=Firebase",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Firebase tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Firebase+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "object-oriented-programming": [
+     {
+      "title": "Refactoring.Guru design patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Object-Oriented Programming",
+      "url": "https://www.freecodecamp.org/news/search/?query=Object-Oriented+Programming",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Object-Oriented Programming tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Object-Oriented+Programming+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "ui-ux-design": [
+     {
+      "title": "freeCodeCamp articles: UI/UX Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=UI%2FUX+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: UI/UX Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=UI%2FUX+Design+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: UI/UX Design",
+      "url": "https://www.classcentral.com/search?q=UI%2FUX+Design&free=true",
+      "type": "search"
+     }
+    ],
+    "sqlite": [
+     {
+      "title": "SQLite documentation",
+      "url": "https://www.sqlite.org/docs.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQLite",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQLite",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQLite tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQLite+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "unit-testing": [
+     {
+      "title": "pytest Getting Started",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "curated"
+     },
+     {
+      "title": "Jest Getting Started",
+      "url": "https://jestjs.io/docs/getting-started",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Unit Testing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Unit+Testing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Unit Testing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Unit+Testing+tutorial+for+beginners",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Expense tracker app with offline storage (SQLite/Room) and charts",
+    "Weather app consuming a REST API with loading/error states and caching",
+    "Chat app with Firebase auth and real-time database"
+   ]
+  },
+  {
+   "slug": "data-engineer",
+   "title": "Data Engineer",
+   "description": "Builds reliable pipelines and warehouses that move and model data at scale.",
+   "required_skills": {
+    "python": 11.76,
+    "sql": 13.76,
+    "etl": 9.8,
+    "apache-spark": 8.82,
+    "apache-airflow": 7.84,
+    "data-warehousing": 7.84,
+    "apache-kafka": 5.88,
+    "aws": 6.86,
+    "dbt": 4.9,
+    "postgresql": 4.9,
+    "docker": 3.92,
+    "linux": 3.92,
+    "git": 3.92,
+    "database-design": 5.88
+   },
+   "prerequisites": {
+    "etl": [
+     "sql",
+     "python"
+    ],
+    "apache-spark": [
+     "python",
+     "sql"
+    ],
+    "apache-airflow": [
+     "python",
+     "etl"
+    ],
+    "data-warehousing": [
+     "sql",
+     "database-design"
+    ],
+    "apache-kafka": [
+     "etl"
+    ],
+    "dbt": [
+     "sql"
+    ],
+    "postgresql": [
+     "sql"
+    ],
+    "docker": [
+     "linux"
+    ]
+   },
+   "resources": {
+    "python": [
+     {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "Harvard CS50's Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Python",
+      "url": "https://www.freecodecamp.org/news/search/?query=Python",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Python tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "sql": [
+     {
+      "title": "SQLBolt interactive lessons",
+      "url": "https://sqlbolt.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Mode SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: SQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=SQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: SQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=SQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "etl": [
+     {
+      "title": "freeCodeCamp articles: ETL",
+      "url": "https://www.freecodecamp.org/news/search/?query=ETL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: ETL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=ETL+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: ETL",
+      "url": "https://www.classcentral.com/search?q=ETL&free=true",
+      "type": "search"
+     }
+    ],
+    "apache-spark": [
+     {
+      "title": "Spark Quick Start",
+      "url": "https://spark.apache.org/docs/latest/quick-start.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Apache Spark",
+      "url": "https://www.freecodecamp.org/news/search/?query=Apache+Spark",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Apache Spark tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Apache+Spark+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "apache-airflow": [
+     {
+      "title": "Airflow tutorial",
+      "url": "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Apache Airflow",
+      "url": "https://www.freecodecamp.org/news/search/?query=Apache+Airflow",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Apache Airflow tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Apache+Airflow+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "data-warehousing": [
+     {
+      "title": "freeCodeCamp articles: Data Warehousing",
+      "url": "https://www.freecodecamp.org/news/search/?query=Data+Warehousing",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Data Warehousing tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Data+Warehousing+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Data Warehousing",
+      "url": "https://www.classcentral.com/search?q=Data+Warehousing&free=true",
+      "type": "search"
+     }
+    ],
+    "apache-kafka": [
+     {
+      "title": "Apache Kafka quickstart",
+      "url": "https://kafka.apache.org/quickstart",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Apache Kafka",
+      "url": "https://www.freecodecamp.org/news/search/?query=Apache+Kafka",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Apache Kafka tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Apache+Kafka+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "aws": [
+     {
+      "title": "AWS Skill Builder / free digital training",
+      "url": "https://aws.amazon.com/training/digital/",
+      "type": "curated"
+     },
+     {
+      "title": "AWS Documentation",
+      "url": "https://docs.aws.amazon.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: AWS",
+      "url": "https://www.freecodecamp.org/news/search/?query=AWS",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: AWS tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=AWS+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "dbt": [
+     {
+      "title": "dbt introduction",
+      "url": "https://docs.getdbt.com/docs/introduction",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: dbt",
+      "url": "https://www.freecodecamp.org/news/search/?query=dbt",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: dbt tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=dbt+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "postgresql": [
+     {
+      "title": "PostgreSQL Tutorial (official)",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: PostgreSQL",
+      "url": "https://www.freecodecamp.org/news/search/?query=PostgreSQL",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: PostgreSQL tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=PostgreSQL+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "docker": [
+     {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "type": "curated"
+     },
+     {
+      "title": "Docker Curriculum",
+      "url": "https://docker-curriculum.com/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Docker",
+      "url": "https://www.freecodecamp.org/news/search/?query=Docker",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Docker tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Docker+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "linux": [
+     {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "type": "curated"
+     },
+     {
+      "title": "Ubuntu: The Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Linux",
+      "url": "https://www.freecodecamp.org/news/search/?query=Linux",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Linux tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Linux+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "git": [
+     {
+      "title": "Pro Git book",
+      "url": "https://git-scm.com/book/en/v2",
+      "type": "curated"
+     },
+     {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/",
+      "type": "curated"
+     },
+     {
+      "title": "freeCodeCamp articles: Git",
+      "url": "https://www.freecodecamp.org/news/search/?query=Git",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Git tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Git+tutorial+for+beginners",
+      "type": "search"
+     }
+    ],
+    "database-design": [
+     {
+      "title": "freeCodeCamp articles: Database Design",
+      "url": "https://www.freecodecamp.org/news/search/?query=Database+Design",
+      "type": "search"
+     },
+     {
+      "title": "YouTube: Database Design tutorial for beginners",
+      "url": "https://www.youtube.com/results?search_query=Database+Design+tutorial+for+beginners",
+      "type": "search"
+     },
+     {
+      "title": "Class Central free courses: Database Design",
+      "url": "https://www.classcentral.com/search?q=Database+Design&free=true",
+      "type": "search"
+     }
+    ]
+   },
+   "mini_projects": [
+    "Batch ETL: ingest a public API daily with Airflow into PostgreSQL, model with dbt",
+    "Streaming pipeline: Kafka producer + Spark Structured Streaming aggregations",
+    "Star-schema warehouse for a retail dataset with documented data-quality checks"
+   ]
+  }
+ ]
+}

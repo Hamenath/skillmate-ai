@@ -1,0 +1,213 @@
+{
+  "role": "ai-engineer",
+  "questions": [
+    {
+      "id": "ai-engineer-01",
+      "skill": "python",
+      "difficulty": "medium",
+      "question": "Explain how Python generators work and why they are memory efficient.",
+      "key_points": [
+        "yield",
+        "lazy",
+        "iterator",
+        "memory",
+        "next"
+      ]
+    },
+    {
+      "id": "ai-engineer-02",
+      "skill": "large-language-models",
+      "difficulty": "easy",
+      "question": "What is a token and why does context window size matter?",
+      "key_points": [
+        "tokens",
+        "context window",
+        "cost",
+        "truncation",
+        "limit"
+      ]
+    },
+    {
+      "id": "ai-engineer-03",
+      "skill": "large-language-models",
+      "difficulty": "medium",
+      "question": "What does temperature control in an LLM?",
+      "key_points": [
+        "randomness",
+        "sampling",
+        "deterministic",
+        "creativity"
+      ]
+    },
+    {
+      "id": "ai-engineer-04",
+      "skill": "prompt-engineering",
+      "difficulty": "medium",
+      "question": "What prompt techniques improve reliability of structured outputs?",
+      "key_points": [
+        "few-shot",
+        "schema",
+        "json",
+        "validation",
+        "retry",
+        "system prompt"
+      ]
+    },
+    {
+      "id": "ai-engineer-05",
+      "skill": "retrieval-augmented-generation",
+      "difficulty": "medium",
+      "question": "Explain the RAG pipeline end to end.",
+      "key_points": [
+        "chunking",
+        "embeddings",
+        "vector search",
+        "retrieve",
+        "context",
+        "generate"
+      ]
+    },
+    {
+      "id": "ai-engineer-06",
+      "skill": "retrieval-augmented-generation",
+      "difficulty": "hard",
+      "question": "How do you choose chunk size and improve retrieval quality?",
+      "key_points": [
+        "chunk size",
+        "overlap",
+        "reranking",
+        "hybrid search",
+        "metadata"
+      ]
+    },
+    {
+      "id": "ai-engineer-07",
+      "skill": "embeddings",
+      "difficulty": "medium",
+      "question": "What are embeddings and how is cosine similarity used?",
+      "key_points": [
+        "vectors",
+        "semantic",
+        "cosine",
+        "distance",
+        "normalize"
+      ]
+    },
+    {
+      "id": "ai-engineer-08",
+      "skill": "vector-databases",
+      "difficulty": "medium",
+      "question": "What does a vector database add over brute-force search?",
+      "key_points": [
+        "ann",
+        "index",
+        "hnsw",
+        "scale",
+        "filtering"
+      ]
+    },
+    {
+      "id": "ai-engineer-09",
+      "skill": "llm-evaluation",
+      "difficulty": "medium",
+      "question": "How would you evaluate an LLM feature before shipping?",
+      "key_points": [
+        "test set",
+        "metrics",
+        "human review",
+        "llm as judge",
+        "regression"
+      ]
+    },
+    {
+      "id": "ai-engineer-10",
+      "skill": "large-language-models",
+      "difficulty": "medium",
+      "question": "What causes hallucinations and how do you reduce them?",
+      "key_points": [
+        "grounding",
+        "retrieval",
+        "citations",
+        "temperature",
+        "validation"
+      ]
+    },
+    {
+      "id": "ai-engineer-11",
+      "skill": "ai-agents",
+      "difficulty": "medium",
+      "question": "How does tool/function calling work in an LLM agent?",
+      "key_points": [
+        "schema",
+        "tool",
+        "arguments",
+        "loop",
+        "result"
+      ]
+    },
+    {
+      "id": "ai-engineer-12",
+      "skill": "prompt-engineering",
+      "difficulty": "hard",
+      "question": "What is prompt injection and how do you defend against it?",
+      "key_points": [
+        "untrusted input",
+        "delimiters",
+        "validation",
+        "least privilege",
+        "instructions"
+      ]
+    },
+    {
+      "id": "ai-engineer-13",
+      "skill": "fine-tuning",
+      "difficulty": "medium",
+      "question": "When would you fine-tune instead of using RAG or prompting?",
+      "key_points": [
+        "style",
+        "format",
+        "data",
+        "cost",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ai-engineer-14",
+      "skill": "fastapi",
+      "difficulty": "easy",
+      "question": "How would you expose an LLM feature through an API with streaming?",
+      "key_points": [
+        "streaming",
+        "sse",
+        "async",
+        "timeouts",
+        "rate limit"
+      ]
+    },
+    {
+      "id": "ai-engineer-15",
+      "skill": "large-language-models",
+      "difficulty": "medium",
+      "question": "How do you control cost and latency of LLM calls?",
+      "key_points": [
+        "caching",
+        "smaller model",
+        "tokens",
+        "batching",
+        "quota"
+      ]
+    },
+    {
+      "id": "ai-engineer-16",
+      "skill": "machine-learning",
+      "difficulty": "easy",
+      "question": "Explain the difference between training and inference.",
+      "key_points": [
+        "learn weights",
+        "predict",
+        "compute",
+        "deployment"
+      ]
+    }
+  ]
+}

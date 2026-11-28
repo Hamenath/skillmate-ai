@@ -1,0 +1,198 @@
+{
+  "role": "cloud-engineer",
+  "questions": [
+    {
+      "id": "cloud-engineer-01",
+      "skill": "aws",
+      "difficulty": "easy",
+      "question": "Explain regions and availability zones.",
+      "key_points": [
+        "region",
+        "availability zone",
+        "latency",
+        "redundancy",
+        "data center"
+      ]
+    },
+    {
+      "id": "cloud-engineer-02",
+      "skill": "aws-iam",
+      "difficulty": "medium",
+      "question": "Explain IAM users, roles and policies, and least privilege.",
+      "key_points": [
+        "role",
+        "policy",
+        "permissions",
+        "least privilege",
+        "assume"
+      ]
+    },
+    {
+      "id": "cloud-engineer-03",
+      "skill": "aws-ec2",
+      "difficulty": "easy",
+      "question": "What EC2 pricing models exist and when to use each?",
+      "key_points": [
+        "on-demand",
+        "reserved",
+        "spot",
+        "savings plans"
+      ]
+    },
+    {
+      "id": "cloud-engineer-04",
+      "skill": "aws-s3",
+      "difficulty": "medium",
+      "question": "How do you secure an S3 bucket?",
+      "key_points": [
+        "block public access",
+        "bucket policy",
+        "encryption",
+        "iam",
+        "versioning"
+      ]
+    },
+    {
+      "id": "cloud-engineer-05",
+      "skill": "networking",
+      "difficulty": "medium",
+      "question": "Explain security groups vs. network ACLs.",
+      "key_points": [
+        "stateful",
+        "stateless",
+        "instance",
+        "subnet",
+        "rules"
+      ]
+    },
+    {
+      "id": "cloud-engineer-06",
+      "skill": "networking",
+      "difficulty": "easy",
+      "question": "What is CIDR notation? How many addresses in a /24?",
+      "key_points": [
+        "prefix",
+        "256",
+        "subnet",
+        "mask"
+      ]
+    },
+    {
+      "id": "cloud-engineer-07",
+      "skill": "serverless",
+      "difficulty": "medium",
+      "question": "When is serverless a good fit and what are its limits?",
+      "key_points": [
+        "event-driven",
+        "cold start",
+        "timeouts",
+        "cost",
+        "scaling"
+      ]
+    },
+    {
+      "id": "cloud-engineer-08",
+      "skill": "terraform",
+      "difficulty": "medium",
+      "question": "How do you structure Terraform for multiple environments?",
+      "key_points": [
+        "modules",
+        "workspaces",
+        "variables",
+        "state",
+        "backend"
+      ]
+    },
+    {
+      "id": "cloud-engineer-09",
+      "skill": "docker",
+      "difficulty": "easy",
+      "question": "Containers vs. virtual machines?",
+      "key_points": [
+        "kernel",
+        "isolation",
+        "lightweight",
+        "hypervisor"
+      ]
+    },
+    {
+      "id": "cloud-engineer-10",
+      "skill": "kubernetes",
+      "difficulty": "medium",
+      "question": "What managed Kubernetes services exist and why use them?",
+      "key_points": [
+        "eks",
+        "aks",
+        "gke",
+        "control plane",
+        "managed"
+      ]
+    },
+    {
+      "id": "cloud-engineer-11",
+      "skill": "cloud-security",
+      "difficulty": "medium",
+      "question": "How do you manage secrets in the cloud?",
+      "key_points": [
+        "secrets manager",
+        "kms",
+        "rotation",
+        "env",
+        "never commit"
+      ]
+    },
+    {
+      "id": "cloud-engineer-12",
+      "skill": "high-availability",
+      "difficulty": "hard",
+      "question": "Design a highly available web application on AWS.",
+      "key_points": [
+        "multi-az",
+        "load balancer",
+        "autoscaling",
+        "rds",
+        "backups"
+      ]
+    },
+    {
+      "id": "cloud-engineer-13",
+      "skill": "cost-optimization",
+      "difficulty": "medium",
+      "question": "How would you reduce a cloud bill by 30%?",
+      "key_points": [
+        "rightsizing",
+        "reserved",
+        "spot",
+        "idle",
+        "storage tiers",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "cloud-engineer-14",
+      "skill": "microsoft-azure",
+      "difficulty": "easy",
+      "question": "Map common AWS services to Azure equivalents.",
+      "key_points": [
+        "virtual machines",
+        "blob storage",
+        "functions",
+        "aks",
+        "entra"
+      ]
+    },
+    {
+      "id": "cloud-engineer-15",
+      "skill": "linux",
+      "difficulty": "easy",
+      "question": "How do you securely connect to and harden a Linux VM?",
+      "key_points": [
+        "ssh keys",
+        "disable password",
+        "firewall",
+        "updates",
+        "bastion"
+      ]
+    }
+  ]
+}
