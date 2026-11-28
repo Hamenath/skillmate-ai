@@ -1,0 +1,8 @@
+{
+  "name": "Priya Raman",
+  "email": "priya.raman@example.com",
+  "skills_subset": ["Python", "Java", "SQL", "FastAPI", "PostgreSQL", "Docker", "Git"],
+  "companies": ["Kaveri Labs", "Monsoon Data Co"],
+  "projects": ["Movie Recommender", "Campus Events App"],
+  "degree": "B.Tech"
+}
