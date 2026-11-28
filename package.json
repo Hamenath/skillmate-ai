@@ -1,0 +1,10 @@
+{
+  "name": "skillmate-ai",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "npm run dev --workspace server & npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "start": "npm start --workspace server"
+  }
+}
